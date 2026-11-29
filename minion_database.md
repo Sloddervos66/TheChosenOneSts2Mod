@@ -2,11 +2,14 @@
 
 **Target: TBD**
 
-| Minion Name    | HP | Passive Effect                                 |  Description        | Implemented (Y/N) |
-|----------------|----|--------------------------------------------------------------|--------------------|-------------------|
-| Bulwark Slime  | 6  | At the start of your turn gain a Slime Guard.                | Defensive minion.  | Y                 |
-| Ravager Slime  | 4  | At the start of your turn gain a Slime Strike.               | Offensive minion.  | Y                 |
-| Red Louse| 6| At the start of your turn gain a Louse Strike.| Offensive minion.| Y|
+| Minion Name    | HP | Passive Effect                                 |          Upgrade | Implemented (Y/N) |
+|----------------|----|--------------------------------------------------------------|--|-------------------|
+| Bulwark Slime  | 6  | At the start of your turn, gain a Slime Guard.                  | -| Y                 |
+| Ravager Slime  | 4  | At the start of your turn, gain a Slime Strike.                 | -| Y                 |
+| Red Louse| 6| At the start of your turn, gain a Louse Strike.| 6 -> 8 HP| Y|
+| Cultist| 8| At the start of your turn, gain 1 Ritual.| 8 -> 10 HP| N|
+| Jaw Worm| 10| At the start of your turn, gain a Thrash.| 10 -> 13 HP| N |
+| Shield Gremlin| 8 | At the start of your turn, gain 5 Block.| 8 -> 10 HP | N|
 
 ### Minion Mechanics
 

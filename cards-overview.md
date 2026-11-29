@@ -51,7 +51,7 @@ Progress: 4 / 96
 *Target distribution: 14 Ritual / 20 Minion / 10 Awakened*
 
 | Name             | Cost | Type           | Rarity   | Target    | Description                                                   | Upgraded              | Implemented (Y/N) |
-|------------------|------|----------------|----------|-----------|---------------------------------------------------------------|-----------------------|-------------------|
+|------------------|------|----------------|----------|-----------|--------------------------------------------------------------------------------------------------------------|-----------------------|-------------------|
 | Stitch Up        | 2    | Skill - Ritual | Uncommon | Self      | Stops Bleeding. Heals 5 HP.                                   | 5 -> 7.               | N                 |
 | Drain            | 2    | Skill - Ritual | Uncommon | Any Enemy | Apply 3 Weak. Gain 3 Strength.                                | 4 Weak, 4 Strength.   | N                 |
 | Invocation       | 2    | Skill - Ritual | Uncommon | Self      | Immediately trigger your Ritual. Then remove all your Ritual. | Trigger Ritual twice. | N                 |
@@ -67,16 +67,16 @@ Progress: 4 / 96
 |                  |      | - Ritual       | Uncommon |           |                                                               |                       | N                 |
 |                  |      | - Ritual       | Uncommon |           |                                                               |                       | N                 |
 | Red Louse                 | 2     | Skill - Minion       | Uncommon | Self          | Summon Red Louse.                                                              | Louse Strike applies 1 Bleeding.                      | Y                 |
-| Cultist                 | 2     | Skill - Minion       | Uncommon | Self          | Summon Cultist.                                                              | Gain 1 Ritual.                      | N                 |
+| Cultist                 | 2     | Skill - Minion       | Uncommon | Self          | Summon Cultist.                                                           | Gain 1 Ritual.                      | N                 |
 | Jaw Worm                 | 2     | Skill - Minion       | Uncommon | Self          | Summon Jaw Worm.                                                              | Thrash gains 2 additional Block.                      | N                 |
-| Shield Gremlin                 | 2     | Skill - Minion       | Uncommon | Self          | Summon Shield Gremlin.                                                              | Gain 2 Block.                       | N                 |
-|                  |      | - Minion       | Uncommon |           |                                                               |                       | N                 |
-|                  |      | - Minion       | Uncommon |           |                                                               |                       | N                 |
-|                  |      | - Minion       | Uncommon |           |                                                               |                       | N                 |
-|                  |      | - Minion       | Uncommon |           |                                                               |                       | N                 |
-|                  |      | - Minion       | Uncommon |           |                                                               |                       | N                 |
-|                  |      | - Minion       | Uncommon |           |                                                               |                       | N                 |
-|                  |      | - Minion       | Uncommon |           |                                                               |                       | N                 |
+| Shield Gremlin                 | 2     | Skill - Minion       | Uncommon | Self          | Summon Shield Gremlin.                                                              | Gain 5 Block.                       | N                 |
+| Thick Hide                 | 2     | Power - Minion       | Uncommon | Self           | Whenever a Minion takes damage, reduce the damage by 1.                                                              | 1 -> 2.                      | N                 |
+| Mend                 | 1      | Skill - Minion       | Uncommon | Self           | Heal all yours Minions for 4 HP.                                                               | 4 -> 6.                      | N                 |
+| Reinforce                 | 1     | Skill - Minion       | Uncommon | Any ally          | Increase a Minion's max HP by 4 and heal it for 4 HP.                                                              | 4 -> 6.                      | N                 |
+| Battle Formation                 | 2      | Skill - Minion       | Uncommon | Self           | All your Minions gain 5 Block.                                                              | 5 -> 8.                      | N                 |
+| Bulwark Formation                 | 2     | Power - Minion       | Uncommon | Self          | Every 2 turns, summon a Bulwark Slime.                                                              | 2 -> 1 energy cost.                      | N                 |
+| Protective Instinct                 | 1     | Attack - Minion       | Uncommon | Any enemy           | Deal 6 damage. Your Minion with the lowest HP gains 5 Block.                                                               | 6 -> 9 damage.                       | N                 |
+| Expendable                 | 1     | Skill - Minion       | Uncommon | Any ally           | Sacrifice a Minion, gain 2 Energy.                                                              | 2 -> 3 energy.                       | N                 |
 |                  |      | - Minion       | Uncommon |           |                                                               |                       | N                 |
 |                  |      | - Minion       | Uncommon |           |                                                               |                       | N                 |
 |                  |      | - Minion       | Uncommon |           |                                                               |                       | N                 |
@@ -106,7 +106,7 @@ Progress: 4 / 96
 |----------|------|-----------------|--------|-----------|---------------------------------------------------------------|---------------------|-------------------|
 | Amputate | 3    | Attack - Ritual | Rare   | Any enemy | Deals 12 damage. Applies 5 bleeding. Gain 2 Ritual. Ethereal. | 5 -> 7, 2 -> 4.     | N                 |
 | Amplify  | 2    | Skill - Ritual  | Rare   | Self      | Double your Ritual. Exhaust.                                  | Triple your Ritual. | N                 |
-|          |      | - Minion        | Rare   |           |                                                               |                     | N                 |
+| Undying Legion         | 3     | Power - Minion        | Rare   | Self           | Whenever a Minion dies, resummon it with 1 HP.                                                              | Minion gains 1 Intangible.                    | N                 |
 |          |      | - Minion        | Rare   |           |                                                               |                     | N                 |
 |          |      | - Minion        | Rare   |           |                                                               |                     | N                 |
 |          |      | - Minion        | Rare   |           |                                                               |                     | N                 |
@@ -139,6 +139,7 @@ Progress: 4 / 96
 | Slime Guard  | 0    | Skill  | Token  | Self      | Gain 2 Block. Exhaust.  | 2 -> 4.  | Y                 |
 | Slime Strike | 0    | Attack | Token  | Any enemy | Deal 2 damage. Exhaust. | 2 -> 4.  | Y                 |
 | Louse Strike| 0| Attack| Token| Any enemy| Deal 4 damage. Exhaust.| Apply 1 Bleeding.| Y|
+| Trash| 0| Attack| Token| Any enemy| Deal 4 damage. Gain 3 Block. Exhaust. | 3 -> 5 Block.| N|
 
 ## Card Distribution Overview
 
