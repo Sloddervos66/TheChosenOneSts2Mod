@@ -27,7 +27,8 @@ public abstract class BaseMinion(bool interactable) : CustomPetModel(interactabl
     {
         var shouldRedirect =
             target.Side == CombatSide.Player &&
-            Creature.PetOwner == target.Player;
+            Creature.PetOwner == target.Player &&
+            Creature.IsAlive;
         
         return base.ModifyUnblockedDamageTarget(
             shouldRedirect
