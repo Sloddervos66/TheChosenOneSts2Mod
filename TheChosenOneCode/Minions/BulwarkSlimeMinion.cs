@@ -9,7 +9,6 @@ namespace TheChosenOne.TheChosenOneCode.Minions;
 
 public class BulwarkSlimeMinion() : BaseMinion()
 {
-    public override int MinInitialHp => 6;
     public override int MaxInitialHp => 6;
 
     public override async Task BeforeHandDraw(Player player, PlayerChoiceContext choiceContext, ICombatState combatState)

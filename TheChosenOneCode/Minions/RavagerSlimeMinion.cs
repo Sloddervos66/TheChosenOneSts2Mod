@@ -9,7 +9,6 @@ namespace TheChosenOne.TheChosenOneCode.Minions;
 
 public class RavagerSlimeMinion() : BaseMinion()
 {
-    public override int MinInitialHp => 4;
     public override int MaxInitialHp => 4;
 
     public override async Task BeforeHandDraw(Player player, PlayerChoiceContext choiceContext, ICombatState combatState)
