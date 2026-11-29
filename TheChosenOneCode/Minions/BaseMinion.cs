@@ -15,7 +15,10 @@ public abstract class BaseMinion() : CustomPetModel(true)
     public event Action<BaseMinion>? OnDeath;
     
     public bool WasSacrificed { get; private set; }
-    
+    public bool IsUpgraded { get; set; }
+
+    public override int MinInitialHp => MaxInitialHp;
+
     protected override MonsterMoveStateMachine GenerateMoveStateMachine()
     {
         var moveState = new MoveState("NOTHING_MOVE", _ => Task.CompletedTask);
