@@ -40,7 +40,6 @@ public class TheChosenOne : PlaceholderCharacterModel
         ModelDb.Card<DefendTheChosenOne>(),
         ModelDb.Card<DefendTheChosenOne>(),
         ModelDb.Card<DefendTheChosenOne>(),
-        ModelDb.Card<DefendTheChosenOne>(),
         ModelDb.Card<Harvest>()
     ];
 
