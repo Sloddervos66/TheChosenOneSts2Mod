@@ -7,7 +7,7 @@ using TheChosenOne.TheChosenOneCode.Cards.Token;
 
 namespace TheChosenOne.TheChosenOneCode.Minions;
 
-public class BulwarkSlimeMinion() : BaseMinion(true)
+public class BulwarkSlimeMinion() : BaseMinion()
 {
     public override int MinInitialHp => 6;
     public override int MaxInitialHp => 6;

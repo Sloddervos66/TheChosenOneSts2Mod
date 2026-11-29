@@ -7,7 +7,7 @@ using TheChosenOne.TheChosenOneCode.Cards.Token;
 
 namespace TheChosenOne.TheChosenOneCode.Minions;
 
-public class RavagerSlimeMinion() : BaseMinion(true)
+public class RavagerSlimeMinion() : BaseMinion()
 {
     public override int MinInitialHp => 4;
     public override int MaxInitialHp => 4;

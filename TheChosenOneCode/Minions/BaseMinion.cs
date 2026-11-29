@@ -10,7 +10,7 @@ using TheChosenOne.TheChosenOneCode.Enums;
 
 namespace TheChosenOne.TheChosenOneCode.Minions;
 
-public abstract class BaseMinion(bool interactable) : CustomPetModel(interactable)
+public abstract class BaseMinion() : CustomPetModel(true)
 {
     public event Action<BaseMinion>? OnDeath;
     
