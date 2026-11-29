@@ -2,10 +2,11 @@
 
 **Target: TBD**
 
-| Minion Name    | HP | Passive Effect                                 | Sacrifice Effect | Description        | Implemented (Y/N) |
-|----------------|----|------------------------------------------------|------------------|--------------------|-------------------|
-| Bulwark Slime  | 6  | At the start of your turn gain a Slime Guard.  | TBD              | Defensive minion.  | Y                 |
-| Ravager Slime  | 4  | At the start of your turn gain a Slime Strike. | TBD              | Offensive minion.  | N                 |
+| Minion Name    | HP | Passive Effect                                 |  Description        | Implemented (Y/N) |
+|----------------|----|--------------------------------------------------------------|--------------------|-------------------|
+| Bulwark Slime  | 6  | At the start of your turn gain a Slime Guard.                | Defensive minion.  | Y                 |
+| Ravager Slime  | 4  | At the start of your turn gain a Slime Strike.               | Offensive minion.  | N                 |
+| Red Louse| 6| At the start of your turn gain a Louse Strike.| Offensive minion.| N|
 
 ### Minion Mechanics
 
@@ -21,9 +22,9 @@
 
 | Feature                  | Implemented (Y/N) |
 |--------------------------|-------------------|
-| Summoning system         | N                 |
+| Summoning system         | Y                 |
 | Minion battlefield slots | N                 |
-| Minion HP system         | N                 |
-| Passive effects          | N                 |
-| Sacrifice system         | N                 |
-| Minion death handling    | N                 |
+| Minion HP system         | Y                 |
+| Passive effects          | Y                 |
+| Sacrifice system         | Y                 |
+| Minion death handling    | Y                 |

@@ -43,6 +43,8 @@
     "THECHOSENONE-RAVAGER_SLIME.title": "Ravager Slime",
     "THECHOSENONE-SACRIFICIAL_DETONATION.description": "Sacrifice a [gold]Minion[/gold]. Deal damage to a random enemy equal to {MultiplyAmount:diff()} times to its current HP.",
     "THECHOSENONE-SACRIFICIAL_DETONATION.title": "Sacrificial Detonation",
+    "THECHOSENONE-RED_LOUSE.description": "Summon [gold]Red Louse[/gold].",
+    "THECHOSENONE-RED_LOUSE.title": "Red Louse",
     
     "THECHOSENONE-BLOOD_INFUSION.description": "The first time each turn you lose HP, gain {RitualPower:diff()} [gold]Ritual[/gold].",
     "THECHOSENONE-BLOOD_INFUSION.title": "Blood Infusion",
@@ -57,5 +59,7 @@
     "THECHOSENONE-SLIME_GUARD.description": "Gain {Block:diff()} [gold]Block[/gold].",
     "THECHOSENONE-SLIME_GUARD.title": "Slime Guard",
     "THECHOSENONE-SLIME_STRIKE.description": "Deal {Damage:diff()} damage.",
-    "THECHOSENONE-SLIME_STRIKE.title": "Slime Strike"
+    "THECHOSENONE-SLIME_STRIKE.title": "Slime Strike",
+    "THECHOSENONE-LOUSE_STRIKE.description": "Deal {Damage:diff()} damage. {IfUpgraded:show:Apply {BleedingPower:diff()} [gold]Bleeding[/gold].|}",
+    "THECHOSENONE-LOUSE_STRIKE.title": "Louse Strike"
 }
