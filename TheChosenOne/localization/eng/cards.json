@@ -50,6 +50,9 @@
     "THECHOSENONE-BLOOD_OFFERING.title": "Blood Offering",
     "THECHOSENONE-BLOODLUST.description": "Whenever you kill an enemy, gain {RitualPower:diff()} [gold]Ritual[/gold].",
     "THECHOSENONE-BLOODLUST.title": "Bloodlust",
+
+    "THECHOSENONE-UNBOUND.description": "{IsAwakened:Deal {AwakenedDamage:diff()} damage.|Deal {Damage:diff()} damage. Gain {Block:diff()} [gold]Block[/gold].}",
+    "THECHOSENONE-UNBOUND.title": "Unbound",
     
     "THECHOSENONE-SLIME_GUARD.description": "Gain {Block:diff()} [gold]Block[/gold].",
     "THECHOSENONE-SLIME_GUARD.title": "Slime Guard",

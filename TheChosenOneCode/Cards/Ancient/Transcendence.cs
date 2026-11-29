@@ -26,14 +26,9 @@ public partial class Transcendence()
             this,
             cardPlay
         );
-        
-        await PowerCmd.Apply<AwakenedPower>(
-            choiceContext,
-            Owner.Creature,
-            1m,
-            Owner.Creature,
-            this
-        );
+
+        if (Owner.Character is Character.TheChosenOne character)
+            await character.Awaken(choiceContext, Owner, cardPlay.Card);
     }
 
     protected override void OnUpgrade()
