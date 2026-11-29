@@ -1,5 +1,5 @@
 {
-    "THECHOSENONE-TRANSCENDENCE.description": "Deal {HpLoss} damage to yourself. Transform into [gold]Awakened[/gold].",
+    "THECHOSENONE-TRANSCENDENCE.description": "Deal {HpLoss} damage to yourself. [gold]Awaken[/gold].",
     "THECHOSENONE-TRANSCENDENCE.title": "Transcendence",
     
     "THECHOSENONE-STRIKE_THE_CHOSEN_ONE.description": "Deal {Damage:diff()} damage.",
