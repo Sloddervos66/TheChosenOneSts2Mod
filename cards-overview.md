@@ -56,6 +56,7 @@ Progress: 4 / 96
 | Drain            | 2    | Skill - Ritual | Uncommon | Any Enemy | Apply 3 Weak. Gain 3 Strength.                                | 4 Weak, 4 Strength.   | N                 |
 | Invocation       | 2    | Skill - Ritual | Uncommon | Self      | Immediately trigger your Ritual. Then remove all your Ritual. | Trigger Ritual twice. | N                 |
 | Eternal Devotion | 2    | Power - Ritual | Uncommon | Self      | At the start of your turn gain 3 Ritual.                      | 2 cost -> 1 cost.     | N                 |
+| Blood Frenzy                 | 1     | Attack - Ritual       | Uncommon | Any Enemy          | Deal 2 damage. Increase this card's damage by {CurrentDamage} this combat. Reset damage to 2 when not used.                                                              | 2 -> 4.                      | N                 |
 |                  |      | - Ritual       | Uncommon |           |                                                               |                       | N                 |
 |                  |      | - Ritual       | Uncommon |           |                                                               |                       | N                 |
 |                  |      | - Ritual       | Uncommon |           |                                                               |                       | N                 |
@@ -65,11 +66,10 @@ Progress: 4 / 96
 |                  |      | - Ritual       | Uncommon |           |                                                               |                       | N                 |
 |                  |      | - Ritual       | Uncommon |           |                                                               |                       | N                 |
 |                  |      | - Ritual       | Uncommon |           |                                                               |                       | N                 |
-|                  |      | - Ritual       | Uncommon |           |                                                               |                       | N                 |
-|                  |      | - Minion       | Uncommon |           |                                                               |                       | N                 |
-|                  |      | - Minion       | Uncommon |           |                                                               |                       | N                 |
-|                  |      | - Minion       | Uncommon |           |                                                               |                       | N                 |
-|                  |      | - Minion       | Uncommon |           |                                                               |                       | N                 |
+| Red Louse                 | 2     | Skill - Minion       | Uncommon | Self          | Summon Red Louse.                                                              | Louse Strike applies 1 Bleeding.                      | N                 |
+| Cultist                 | 2     | Skill - Minion       | Uncommon | Self          | Summon Cultist.                                                              | Gain 1 Ritual.                      | N                 |
+| Jaw Worm                 | 2     | Skill - Minion       | Uncommon | Self          | Summon Jaw Worm.                                                              | Thrash gains 2 additional Block.                      | N                 |
+| Shield Gremlin                 | 2     | Skill - Minion       | Uncommon | Self          | Summon Shield Gremlin.                                                              | Gain 2 Block.                       | N                 |
 |                  |      | - Minion       | Uncommon |           |                                                               |                       | N                 |
 |                  |      | - Minion       | Uncommon |           |                                                               |                       | N                 |
 |                  |      | - Minion       | Uncommon |           |                                                               |                       | N                 |
