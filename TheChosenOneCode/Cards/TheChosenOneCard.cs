@@ -24,6 +24,7 @@ public abstract class TheChosenOneCard(int cost, CardType type, CardRarity rarit
     protected const string DefaultAttackVfx = "vfx/vfx_attack_slash";
     
     public virtual CardStatus Status => CardStatus.None;
+    public virtual bool AllowCrossCharacterGeneration => true;
     
     //Image size:
     //Normal art: 1000x760 (Using 500x380 should also work, it will simply be scaled.)

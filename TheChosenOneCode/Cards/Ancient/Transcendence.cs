@@ -14,6 +14,7 @@ public partial class Transcendence()
     protected override IEnumerable<DynamicVar> CanonicalVars => [new HpLossVar(10m)];
     protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<AwakenedPower>()];
     public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
+    public override bool AllowCrossCharacterGeneration => false;
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
