@@ -66,7 +66,7 @@ Progress: 4 / 96
 |                  |      | - Ritual       | Uncommon |           |                                                               |                       | N                 |
 |                  |      | - Ritual       | Uncommon |           |                                                               |                       | N                 |
 |                  |      | - Ritual       | Uncommon |           |                                                               |                       | N                 |
-| Red Louse                 | 2     | Skill - Minion       | Uncommon | Self          | Summon Red Louse.                                                              | Louse Strike applies 1 Bleeding.                      | N                 |
+| Red Louse                 | 2     | Skill - Minion       | Uncommon | Self          | Summon Red Louse.                                                              | Louse Strike applies 1 Bleeding.                      | Y                 |
 | Cultist                 | 2     | Skill - Minion       | Uncommon | Self          | Summon Cultist.                                                              | Gain 1 Ritual.                      | N                 |
 | Jaw Worm                 | 2     | Skill - Minion       | Uncommon | Self          | Summon Jaw Worm.                                                              | Thrash gains 2 additional Block.                      | N                 |
 | Shield Gremlin                 | 2     | Skill - Minion       | Uncommon | Self          | Summon Shield Gremlin.                                                              | Gain 2 Block.                       | N                 |
@@ -137,7 +137,8 @@ Progress: 4 / 96
 | Name         | Cost | Type   | Rarity | Target    | Description    | Upgraded | Implemented (Y/N) |
 |--------------|------|--------|--------|-----------|-------------------------|----------|-------------------|
 | Slime Guard  | 0    | Skill  | Token  | Self      | Gain 2 Block. Exhaust.  | 2 -> 4.  | Y                 |
-| Slime Strike | 0    | Attack | Token  | Any enemy | Deal 2 damage. Exhaust. | 2 -> 4.  | N                 |
+| Slime Strike | 0    | Attack | Token  | Any enemy | Deal 2 damage. Exhaust. | 2 -> 4.  | Y                 |
+| Louse Strike| 0| Attack| Token| Any enemy| Deal 4 damage. Exhaust.| Apply 1 Bleeding.| Y|
 
 ## Card Distribution Overview
 

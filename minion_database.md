@@ -5,8 +5,8 @@
 | Minion Name    | HP | Passive Effect                                 |  Description        | Implemented (Y/N) |
 |----------------|----|--------------------------------------------------------------|--------------------|-------------------|
 | Bulwark Slime  | 6  | At the start of your turn gain a Slime Guard.                | Defensive minion.  | Y                 |
-| Ravager Slime  | 4  | At the start of your turn gain a Slime Strike.               | Offensive minion.  | N                 |
-| Red Louse| 6| At the start of your turn gain a Louse Strike.| Offensive minion.| N|
+| Ravager Slime  | 4  | At the start of your turn gain a Slime Strike.               | Offensive minion.  | Y                 |
+| Red Louse| 6| At the start of your turn gain a Louse Strike.| Offensive minion.| Y|
 
 ### Minion Mechanics
 
