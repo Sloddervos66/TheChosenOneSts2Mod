@@ -7,7 +7,9 @@ namespace TheChosenOne.TheChosenOneCode.Cards;
 public abstract class AwakenedCard(int cost, CardType type, CardRarity rarity, TargetType target)
     : TheChosenOneCard(cost, type, rarity, target)
 {
-    protected bool IsAwakened => Owner.Character is Character.TheChosenOne { CurrentState: CharacterState.Awakened };
+    protected bool IsAwakened => 
+        !IsCanonical &&
+        Owner.Character is Character.TheChosenOne { CurrentState: CharacterState.Awakened };
 
     protected override void AddExtraArgsToDescription(LocString description)
     {
