@@ -17,7 +17,7 @@ Progress: 4 / 96
 | Name          | Cost | Type  | Rarity  | Target | Description                                                                       | Upgraded      | Implemented (Y/N) |
 |---------------|------|-------|---------|--------|-----------------------------------------------------------------------------------|---------------|-------------------|
 | Transcendence | 2    | Skill | Ancient | Self   | Deal 10 damage to yourself. Transform into Awakened. Exhaust.                     | 10 -> 5.      | Y                 |
-| Recognition   | 3    | Power | Ancient | Self   | Heal 1 HP for every 5 HP lost. Gain 10 Plating. Gain 2 Ritual. Ethereal. Exhaust. | 1 HP -> 2 HP. | N                 |
+| Recognition   | 3    | Skill | Ancient | Self   | Heal 1 HP for every 5 HP lost. Gain 10 Plating. Gain 2 Ritual. Ethereal. Exhaust. | 1 HP -> 2 HP. | Y                 |
 
 ## Common Cards (20)
 
