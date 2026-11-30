@@ -1,5 +1,7 @@
 # The Chosen One — Card Database
 
+TODO: Make every implemented class sealed.
+
 **Target: 96 cards**
 
 Progress: 4 / 96

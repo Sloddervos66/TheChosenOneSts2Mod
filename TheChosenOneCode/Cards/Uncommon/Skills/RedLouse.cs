@@ -7,7 +7,7 @@ using HoverTipExtensions = TheChosenOne.TheChosenOneCode.Extensions.HoverTipExte
 
 namespace TheChosenOne.TheChosenOneCode.Cards.Uncommon.Skills;
 
-public class RedLouse() 
+public sealed class RedLouse() 
     : TheChosenOneCard(2, CardType.Skill, CardRarity.Uncommon, TargetType.Self)
 {
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>

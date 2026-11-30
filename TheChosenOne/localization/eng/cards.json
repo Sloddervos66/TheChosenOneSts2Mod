@@ -45,6 +45,9 @@
     "THECHOSENONE-RAVAGER_SLIME.title": "Ravager Slime",
     "THECHOSENONE-SACRIFICIAL_DETONATION.description": "Sacrifice a [gold]Minion[/gold]. Deal damage to a random enemy equal to {MultiplyAmount:diff()} times to its current HP.",
     "THECHOSENONE-SACRIFICIAL_DETONATION.title": "Sacrificial Detonation",
+    "THECHOSENONE-STITCH_UP.description": "Remove all [gold]Bleeding[/gold]. Heal {Heal:diff()} HP.",
+    "THECHOSENONE-STITCH_UP.title": "Stitch Up",
+    
     "THECHOSENONE-RED_LOUSE.description": "Summon [gold]Red Louse[/gold].",
     "THECHOSENONE-RED_LOUSE.title": "Red Louse",
     
