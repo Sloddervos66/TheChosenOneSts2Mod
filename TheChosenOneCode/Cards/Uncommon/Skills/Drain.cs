@@ -7,7 +7,7 @@ using MegaCrit.Sts2.Core.Models.Powers;
 
 namespace TheChosenOne.TheChosenOneCode.Cards.Uncommon.Skills;
 
-public class Drain()
+public sealed class Drain()
     : UncommonCard(2, CardType.Skill, TargetType.AnyEnemy)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>

@@ -49,6 +49,8 @@
     "THECHOSENONE-STITCH_UP.title": "Stitch Up",
     "THECHOSENONE-DRAIN.description": "Apply {WeakPower:diff()} [gold]Weak[/gold]. Gain {StrengthPower:diff()} [gold]Strength[/gold].",
     "THECHOSENONE-DRAIN.title": "Drain",
+    "THECHOSENONE-INVOCATION.description": "Immediately trigger your [gold]Ritual[/gold]{IfUpgraded:show: twice|}, then remove all your [gold]Ritual[/gold].",
+    "THECHOSENONE-INVOCATION.title": "Invocation",
     
     "THECHOSENONE-RED_LOUSE.description": "Summon [gold]Red Louse[/gold].",
     "THECHOSENONE-RED_LOUSE.title": "Red Louse",
@@ -67,6 +69,6 @@
     "THECHOSENONE-SLIME_GUARD.title": "Slime Guard",
     "THECHOSENONE-SLIME_STRIKE.description": "Deal {Damage:diff()} damage.",
     "THECHOSENONE-SLIME_STRIKE.title": "Slime Strike",
-    "THECHOSENONE-LOUSE_STRIKE.description": "Deal {Damage:diff()} damage. {IfUpgraded:show:Apply {BleedingPower:diff()} [gold]Bleeding[/gold].|}",
+    "THECHOSENONE-LOUSE_STRIKE.description": "Deal {Damage:diff()} damage.{IfUpgraded:show: Apply {BleedingPower:diff()} [gold]Bleeding[/gold].|}",
     "THECHOSENONE-LOUSE_STRIKE.title": "Louse Strike"
 }
