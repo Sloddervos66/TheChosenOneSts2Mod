@@ -9,8 +9,6 @@ namespace TheChosenOne.TheChosenOneCode.Cards.Common.Awakened;
 public class Unbound() 
     : AwakenedCard(1, CardType.Attack, CardRarity.Common, TargetType.AnyEnemy)
 {
-    private const string AwakenedDamage = "AwakenedDamage";
-
     public override bool AllowCrossCharacterGeneration => false;
 
     protected override IEnumerable<DynamicVar> CanonicalVars =>
