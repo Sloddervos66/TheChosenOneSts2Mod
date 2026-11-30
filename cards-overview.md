@@ -55,7 +55,7 @@ Progress: 4 / 96
 | Name             | Cost | Type           | Rarity   | Target    | Description                                                   | Upgraded              | Implemented (Y/N) |
 |------------------|------|----------------|----------|-----------|--------------------------------------------------------------------------------------------------------------|-----------------------|-------------------|
 | Stitch Up        | 2    | Skill - Ritual | Uncommon | Self      | Remove all Bleeding. Heal 5 HP.                                   | 5 -> 7.               | Y                 |
-| Drain            | 2    | Skill - Ritual | Uncommon | Any enemy | Apply 3 Weak. Gain 3 Strength.                                | 4 Weak, 4 Strength.   | N                 |
+| Drain            | 2    | Skill - Ritual | Uncommon | Any enemy | Apply 2 Weak. Gain 2 Strength. Exhaust.                                | 3 Weak, 3 Strength.   | Y                 |
 | Invocation       | 2    | Skill - Ritual | Uncommon | Self      | Immediately trigger your Ritual. Then remove all your Ritual. | Trigger Ritual twice. | N                 |
 | Eternal Devotion | 2    | Power - Ritual | Uncommon | Self      | At the start of your turn gain 2 Ritual.                      | 2 -> 3 Ritual.     | N                 |
 | Blood Frenzy                 | 1     | Attack - Ritual       | Uncommon | Any enemy          | Deal 2 damage. Increase this card's damage by {CurrentDamage} this combat. Reset damage to 2 when not used.                                                              | 2 -> 4.                      | N                 |

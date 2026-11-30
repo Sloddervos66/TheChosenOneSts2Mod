@@ -47,6 +47,8 @@
     "THECHOSENONE-SACRIFICIAL_DETONATION.title": "Sacrificial Detonation",
     "THECHOSENONE-STITCH_UP.description": "Remove all [gold]Bleeding[/gold]. Heal {Heal:diff()} HP.",
     "THECHOSENONE-STITCH_UP.title": "Stitch Up",
+    "THECHOSENONE-DRAIN.description": "Apply {WeakPower:diff()} [gold]Weak[/gold]. Gain {StrengthPower:diff()} [gold]Strength[/gold].",
+    "THECHOSENONE-DRAIN.title": "Drain",
     
     "THECHOSENONE-RED_LOUSE.description": "Summon [gold]Red Louse[/gold].",
     "THECHOSENONE-RED_LOUSE.title": "Red Louse",
