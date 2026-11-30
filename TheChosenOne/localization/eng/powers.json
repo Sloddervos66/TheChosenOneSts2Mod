@@ -17,5 +17,9 @@
 
     "THECHOSENONE-BLOODLUST_POWER.description": "Whenever you kill an enemy, gain [gold]Ritual[/gold].",
     "THECHOSENONE-BLOODLUST_POWER.smartDescription": "Whenever you kill an enemy, gain [blue]{Amount}[/blue] [gold]Ritual[/gold].",
-    "THECHOSENONE-BLOODLUST_POWER.title": "Bloodlust"
+    "THECHOSENONE-BLOODLUST_POWER.title": "Bloodlust",
+
+    "THECHOSENONE-ETERNAL_DEVOTION_POWER.description": "At the start of your turn, gain [gold]Ritual[/gold].",
+    "THECHOSENONE-ETERNAL_DEVOTION_POWER.smartDescription": "At the start of your turn, gain [blue]{Amount}[/blue] [gold]Ritual[/gold].",
+    "THECHOSENONE-ETERNAL_DEVOTION_POWER.title": "Eternal Devotion"
 }
