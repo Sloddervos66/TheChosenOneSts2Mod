@@ -29,6 +29,8 @@
     "THECHOSENONE-COORDINATED_ASSAULT.title": "Coordinated Assault",
     "THECHOSENONE-SAVAGE_COMMAND.description": "Deal {Damage:diff()} damage. If you have a [gold]Minion[/gold], deal {MinionDamage:diff()} additional damage.",
     "THECHOSENONE-SAVAGE_COMMAND.title": "Savage Command",
+    "THECHOSENONE-BLOOD_FRENZY.description": "Deal [gold]{Damage:diff()}[/gold] damage. Increase this card's damage by [gold]{Damage:diff()}[/gold] this combat. Reset damage to {BaseDamage:diff()} when not used.",
+    "THECHOSENONE-BLOOD_FRENZY.title": "Blood Frenzy",
     
     "THECHOSENONE-SECRECY.description": "Gain {Block:diff()} [gold]Block[/gold]. Add [gold]Retain[/gold] to a card in your [gold]Hand[/gold].",
     "THECHOSENONE-SECRECY.selectionScreenPrompt": "Select a card to add [gold]Retain[/gold] to.",
