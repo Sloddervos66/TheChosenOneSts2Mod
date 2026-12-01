@@ -67,6 +67,8 @@
     "THECHOSENONE-BLOODLUST.title": "Bloodlust",
     "THECHOSENONE-ETERNAL_DEVOTION.description": "At the start of your turn gain {EternalDevotionPower:diff()} [gold]Ritual[/gold].",
     "THECHOSENONE-ETERNAL_DEVOTION.title": "Eternal Devotion",
+    "THECHOSENONE-BLOODTHIRSTY.description": "Whenever you attack an enemy, apply {BleedingPower:diff()} [gold]Bleeding[/gold].",
+    "THECHOSENONE-BLOODTHIRSTY.title": "Bloodthirsty",
 
     "THECHOSENONE-UNBOUND.description": "{IsAwakened:Deal {AwakenedDamage:diff()} damage.|Deal {Damage:diff()} damage. Gain {Block:diff()} [gold]Block[/gold].}",
     "THECHOSENONE-UNBOUND.title": "Unbound",

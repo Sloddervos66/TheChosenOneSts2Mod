@@ -21,5 +21,9 @@
 
     "THECHOSENONE-ETERNAL_DEVOTION_POWER.description": "At the start of your turn, gain [gold]Ritual[/gold].",
     "THECHOSENONE-ETERNAL_DEVOTION_POWER.smartDescription": "At the start of your turn, gain [blue]{Amount}[/blue] [gold]Ritual[/gold].",
-    "THECHOSENONE-ETERNAL_DEVOTION_POWER.title": "Eternal Devotion"
+    "THECHOSENONE-ETERNAL_DEVOTION_POWER.title": "Eternal Devotion",
+
+    "THECHOSENONE-BLOODTHIRSTY_POWER.description": "Whenever you attack an enemy, apply [gold]Bleeding[/gold].",
+    "THECHOSENONE-BLOODTHIRSTY_POWER.smartDescription": "Whenever you attack an enemy, apply [blue]{Amount}[/blue] [gold]Bleeding[/gold].",
+    "THECHOSENONE-BLOODTHIRSTY_POWER.title": "Bloodthirsty"
 }
