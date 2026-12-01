@@ -3,6 +3,7 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Models.Powers;
+using TheChosenOne.TheChosenOneCode.Constants;
 
 namespace TheChosenOne.TheChosenOneCode.Cards.Uncommon.Skills;
 
@@ -15,7 +16,7 @@ public sealed class Invocation()
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        await CreatureCmd.TriggerAnim(Owner.Creature, "Cast", Owner.Character.CastAnimDelay);
+        await CreatureCmd.TriggerAnim(Owner.Creature, TriggerAnimNames.Cast, Owner.Character.CastAnimDelay);
         
         var currentRitual = Owner.Creature.GetPower<RitualPower>();
         if (currentRitual is null)

@@ -4,6 +4,7 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models.Powers;
+using TheChosenOne.TheChosenOneCode.Constants;
 using TheChosenOne.TheChosenOneCode.Powers;
 
 namespace TheChosenOne.TheChosenOneCode.Cards.Common.Powers;
@@ -16,7 +17,7 @@ public class BloodInfusion()
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        await CreatureCmd.TriggerAnim(Owner.Creature, "PowerUp", Owner.Character.PowerUpAnimDelay);
+        await CreatureCmd.TriggerAnim(Owner.Creature, TriggerAnimNames.PowerUp, Owner.Character.PowerUpAnimDelay);
         await PowerCmd.Apply<BloodInfusionPower>(
             choiceContext, 
             Owner.Creature, 
