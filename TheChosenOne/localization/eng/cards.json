@@ -53,6 +53,8 @@
     "THECHOSENONE-DRAIN.title": "Drain",
     "THECHOSENONE-INVOCATION.description": "Immediately trigger your [gold]Ritual[/gold]{IfUpgraded:show: twice|}, then remove all your [gold]Ritual[/gold].",
     "THECHOSENONE-INVOCATION.title": "Invocation",
+    "THECHOSENONE-SACRIFICIAL_BLOOD.description": "Remove all [gold]Bleeding[/gold] from an enemy. Gain [gold]Ritual[/gold] equal to the amount of [gold]Bleeding[/gold] removed.",
+    "THECHOSENONE-SACRIFICIAL_BLOOD.title": "Sacrificial Blood",
     
     "THECHOSENONE-RED_LOUSE.description": "Summon [gold]Red Louse[/gold].",
     "THECHOSENONE-RED_LOUSE.title": "Red Louse",
