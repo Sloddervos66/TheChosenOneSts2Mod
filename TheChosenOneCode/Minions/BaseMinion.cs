@@ -2,6 +2,8 @@
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.HoverTips;
+using MegaCrit.Sts2.Core.Localization;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.MonsterMoves.MonsterMoveStateMachine;
@@ -32,6 +34,10 @@ public abstract class BaseMinion() : CustomPetModel(true)
 	    }
     }
 
+    public virtual LocString Description => new("monsters", $"{Id.Entry}.description");
+    public virtual LocString CombatDescription => new("monsters", $"{Id.Entry}.combat_description");
+    public virtual IEnumerable<IHoverTip> ExtraHoverTips => [];
+    
     public override int MinInitialHp => MaxInitialHp;
 
     protected virtual IEnumerable<DynamicVar> CanonicalVars => [];

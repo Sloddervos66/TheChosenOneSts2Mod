@@ -1,16 +1,25 @@
 {
     "THECHOSENONE-BULWARK_SLIME_MINION.name": "Bulwark Slime",
     "THECHOSENONE-BULWARK_SLIME_MINION.description": "{MaxInitialHp} HP. At the start of your turn gain [gold]Slime Guard[/gold].",
+    "THECHOSENONE-BULWARK_SLIME_MINION.combat_description": "At the start of your turn gain [gold]Slime Guard[/gold].",
 
     "THECHOSENONE-RAVAGER_SLIME_MINION.name": "Ravager Slime",
     "THECHOSENONE-RAVAGER_SLIME_MINION.description": "{MaxInitialHp} HP. At the start of your turn gain [gold]Slime Strike[/gold].",
+    "THECHOSENONE-RAVAGER_SLIME_MINION.combat_description": "At the start of your turn gain [gold]Slime Strike[/gold].",
 
     "THECHOSENONE-RED_LOUSE_MINION.name": "Red Louse",
-    "THECHOSENONE-RED_LOUSE_MINION.description": "{MaxInitialHp} HP. At the start of your turn gain [gold]Louse Strike[/gold].",
+    "THECHOSENONE-RED_LOUSE_MINION.description": "{MaxInitialHp} HP. At the start of your turn gain [gold]Louse Strike[/gold].",   
+    "THECHOSENONE-RED_LOUSE_MINION.combat_description": "At the start of your turn gain [gold]Louse Strike[/gold].",
 
     "THECHOSENONE-CULTIST_MINION.name": "Cultist",
     "THECHOSENONE-CULTIST_MINION.description": "{MaxInitialHp} HP. At the start of your turn gain {RitualPower:diff()} [gold]Ritual[/gold].",
+    "THECHOSENONE-CULTIST_MINION.combat_description": "At the start of your turn gain {RitualPower:diff()} [gold]Ritual[/gold].",
 
     "THECHOSENONE-JAW_WORM_MINION.name": "Jaw Worm",
-    "THECHOSENONE-JAW_WORM_MINION.description": "{MaxInitialHp} HP. At the start of your turn gain [gold]Gnash[/gold]."
+    "THECHOSENONE-JAW_WORM_MINION.description": "{MaxInitialHp} HP. At the start of your turn gain [gold]Gnash[/gold].",
+    "THECHOSENONE-JAW_WORM_MINION.combat_description": "At the start of your turn gain [gold]Gnash[/gold].",
+
+    "THECHOSENONE-SHIELD_GREMLIN_MINION.name": "Shield Gremlin",
+    "THECHOSENONE-SHIELD_GREMLIN_MINION.description": "{MaxInitialHp} HP. At the end of your turn gain {Block:diff()} [gold]Block[/gold].",
+    "THECHOSENONE-SHIELD_GREMLIN_MINION.combat_description": "At the end of your turn gain {Block:diff()} [gold]Block[/gold]."
 }

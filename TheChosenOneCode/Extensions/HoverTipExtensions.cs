@@ -10,16 +10,25 @@ public static class HoverTipExtensions
     public static IHoverTip FromMonster<T>(bool upgraded = false) where T : BaseMinion
     {
         var monster = ModelDb.Monster<T>();
-        
         monster.IsUpgraded = upgraded;
         
-        var description = new LocString(
-            "monsters",
-            monster.Id.Entry + ".description"
-        );
-        monster.DynamicVars.AddTo(description);
-        description.Add("MaxInitialHp", monster.MaxInitialHp);
+        return GetHoverTipFromMinion(monster, false);
+    }
+
+    public static IHoverTip FromMonster(BaseMinion monster, bool inCombat)
+    {
+        return GetHoverTipFromMinion(monster, inCombat);
+    }
+
+    private static HoverTip GetHoverTipFromMinion(BaseMinion minion, bool inCombat)
+    {
+        var description = inCombat
+            ? minion.CombatDescription
+            : minion.Description;
         
-        return new HoverTip(monster.Title, description);
+        minion.DynamicVars.AddTo(description);
+        description.Add("MaxInitialHp", minion.MaxInitialHp);
+
+        return new HoverTip(minion.Title, description);
     }
 }
