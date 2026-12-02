@@ -63,7 +63,7 @@ public class BleedingPower : TheChosenOnePower
 		if (power != this)
 			return;
 
-		DynamicVars[BleedDamage].BaseValue = Amount * 5;
+		DynamicVars[BleedDamage].BaseValue = Amount * 2;
 	}
 
 	private async Task Trigger(PlayerChoiceContext choiceContext)
