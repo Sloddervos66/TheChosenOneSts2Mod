@@ -65,6 +65,8 @@
     "THECHOSENONE-BLOODIED_MANTLE.title": "Bloodied Mantle",
     "THECHOSENONE-BLOOD_SURGE.description": "Lose {Damage:diff()} HP. Gain {Energy:diff()} [gold]Energy[/gold].",
     "THECHOSENONE-BLOOD_SURGE.title": "Blood Surge",
+    "THECHOSENONE-BLOODGUARD.description": "Gain {Block:diff()} [gold]Block[/gold]. Gain {CalculationExtra:diff()} additional [gold]Block[/gold] for each [gold]Ritual[/gold].{InCombat: (Gain {CalculatedBlock:diff()} [gold]Block[/gold])|}",
+    "THECHOSENONE-BLOODGUARD.title": "Bloodguard",
     
     "THECHOSENONE-RED_LOUSE.description": "Summon [gold]Red Louse[/gold].",
     "THECHOSENONE-RED_LOUSE.title": "Red Louse",
