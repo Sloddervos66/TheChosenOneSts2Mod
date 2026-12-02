@@ -61,6 +61,8 @@
     "THECHOSENONE-INVOCATION.title": "Invocation",
     "THECHOSENONE-SACRIFICIAL_BLOOD.description": "Remove all [gold]Bleeding[/gold] from an enemy. Gain [gold]Ritual[/gold] equal to the amount of [gold]Bleeding[/gold] removed.",
     "THECHOSENONE-SACRIFICIAL_BLOOD.title": "Sacrificial Blood",
+    "THECHOSENONE-BLOODIED_MANTLE.description": "Gain {Block:diff()} [gold]Block[/gold]. Apply {BleedingPower:diff()} [gold]Bleeding[/gold] to ALL enemies.",
+    "THECHOSENONE-BLOODIED_MANTLE.title": "Bloodied Mantle",
     
     "THECHOSENONE-RED_LOUSE.description": "Summon [gold]Red Louse[/gold].",
     "THECHOSENONE-RED_LOUSE.title": "Red Louse",
