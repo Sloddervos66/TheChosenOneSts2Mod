@@ -2,6 +2,7 @@
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.MonsterMoves.MonsterMoveStateMachine;
 using MegaCrit.Sts2.Core.ValueProps;
@@ -17,8 +18,26 @@ public abstract class BaseMinion() : CustomPetModel(true)
     public bool WasSacrificed { get; private set; }
     public bool IsUpgraded { get; set; }
 
+    public DynamicVarSet DynamicVars
+    {
+	    get
+	    {
+		    if (_dynamicVars is not null)
+			    return _dynamicVars;
+
+		    _dynamicVars = new DynamicVarSet(CanonicalVars);
+		    _dynamicVars.InitializeWithOwner(this);
+
+		    return _dynamicVars;
+	    }
+    }
+
     public override int MinInitialHp => MaxInitialHp;
 
+    protected virtual IEnumerable<DynamicVar> CanonicalVars => [];
+
+    private DynamicVarSet? _dynamicVars;
+    
     protected override MonsterMoveStateMachine GenerateMoveStateMachine()
     {
         var moveState = new MoveState("NOTHING_MOVE", _ => Task.CompletedTask);

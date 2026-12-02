@@ -69,7 +69,7 @@
     "THECHOSENONE-BLOODGUARD.title": "Bloodguard",
     "THECHOSENONE-RED_LOUSE.description": "Summon [gold]Red Louse[/gold].",
     "THECHOSENONE-RED_LOUSE.title": "Red Louse",
-    "THECHOSENONE-CULTIST.description": "Summon [gold]Cultist[/gold].",
+    "THECHOSENONE-CULTIST.description": "Summon [gold]Cultist[/gold].{IfUpgraded:show: Gain {RitualPower:diff()} [gold]Ritual[/gold].|}",
     "THECHOSENONE-CULTIST.title": "Cultist",
     
     "THECHOSENONE-BLOOD_INFUSION.description": "The first time each turn you lose HP, gain {RitualPower:diff()} [gold]Ritual[/gold].",

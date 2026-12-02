@@ -17,6 +17,7 @@ public static class HoverTipExtensions
             "monsters",
             monster.Id.Entry + ".description"
         );
+        monster.DynamicVars.AddTo(description);
         description.Add("MaxInitialHp", monster.MaxInitialHp);
         
         return new HoverTip(monster.Title, description);

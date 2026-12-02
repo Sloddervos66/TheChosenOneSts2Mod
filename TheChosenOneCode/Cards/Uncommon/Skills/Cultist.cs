@@ -12,10 +12,7 @@ namespace TheChosenOne.TheChosenOneCode.Cards.Uncommon.Skills;
 public sealed class Cultist()
 	: UncommonCard(2, CardType.Skill, TargetType.Self)
 {
-	protected override IEnumerable<DynamicVar> CanonicalVars => 
-		IsUpgraded
-			? [new PowerVar<RitualPower>(1m)]
-			: [];
+	protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<RitualPower>(1m)];
 
 	protected override IEnumerable<IHoverTip> ExtraHoverTips => 
 		IsUpgraded 
