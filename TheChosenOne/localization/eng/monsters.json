@@ -9,5 +9,8 @@
     "THECHOSENONE-RED_LOUSE_MINION.description": "{MaxInitialHp} HP. At the start of your turn gain [gold]Louse Strike[/gold].",
 
     "THECHOSENONE-CULTIST_MINION.name": "Cultist",
-    "THECHOSENONE-CULTIST_MINION.description": "{MaxInitialHp} HP. At the start of your turn gain {RitualPower:diff()} [gold]Ritual[/gold]."
+    "THECHOSENONE-CULTIST_MINION.description": "{MaxInitialHp} HP. At the start of your turn gain {RitualPower:diff()} [gold]Ritual[/gold].",
+
+    "THECHOSENONE-JAW_WORM_MINION.name": "Jaw Worm",
+    "THECHOSENONE-JAW_WORM_MINION.description": "{MaxInitialHp} HP. At the start of your turn gain [gold]Gnash[/gold]."
 }

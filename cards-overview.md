@@ -70,7 +70,7 @@ Progress: 4 / 96
 | Ritual Ward                 | 2      | Power - Ritual       | Uncommon | Self          | Whenever you gain Ritual, gain 3 Block.                                                                                                          | 3 -> 4 Ritual.                                    | Y                 |
 | Red Louse                 | 2     | Skill - Minion       | Uncommon | Self          | Summon Red Louse.                                                                                                                                | Louse Strike applies 1 Bleeding.                  | Y                 |
 | Cultist                 | 2     | Skill - Minion       | Uncommon | Self          | Summon Cultist.                                                                                                                                  | Gain 1 Ritual.                                    | Y                 |
-| Jaw Worm                 | 2     | Skill - Minion       | Uncommon | Self          | Summon Jaw Worm.                                                                                                                                 | Thrash gains 2 additional Block.                  | N                 |
+| Jaw Worm                 | 2     | Skill - Minion       | Uncommon | Self          | Summon Jaw Worm.                                                                                                                                 | Gnash gains 2 additional Block.                  | Y                 |
 | Shield Gremlin                 | 2     | Skill - Minion       | Uncommon | Self          | Summon Shield Gremlin.                                                                                                                           | Gain 5 Block.                                     | N                 |
 | Thick Hide                 | 2     | Power - Minion       | Uncommon | Self           | Whenever a Minion takes damage, reduce the damage by 1.                                                                                          | 1 -> 2.                                           | N                 |
 | Mend                 | 1      | Skill - Minion       | Uncommon | Self           | Heal all yours Minions for 4 HP.                                                                                                                 | 4 -> 6.                                           | N                 |
@@ -141,7 +141,7 @@ Progress: 4 / 96
 | Slime Guard  | 0    | Skill  | Token  | Self      | Gain 2 Block. Exhaust.  | 2 -> 4.  | Y                 |
 | Slime Strike | 0    | Attack | Token  | Any enemy | Deal 2 damage. Exhaust. | 2 -> 4.  | Y                 |
 | Louse Strike| 0| Attack| Token| Any enemy| Deal 4 damage. Exhaust.| Apply 1 Bleeding.| Y|
-| Trash| 0| Attack| Token| Any enemy| Deal 4 damage. Gain 3 Block. Exhaust. | 3 -> 5 Block.| N|
+| Gnash| 0| Attack| Token| Any enemy| Deal 4 damage. Gain 3 Block. Exhaust. | 3 -> 5 Block.| Y|
 
 ## Card Distribution Overview
 

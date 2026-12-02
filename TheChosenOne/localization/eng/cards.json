@@ -71,6 +71,8 @@
     "THECHOSENONE-RED_LOUSE.title": "Red Louse",
     "THECHOSENONE-CULTIST.description": "Summon [gold]Cultist[/gold].{IfUpgraded:show: Gain {RitualPower:diff()} [gold]Ritual[/gold].|}",
     "THECHOSENONE-CULTIST.title": "Cultist",
+    "THECHOSENONE-JAW_WORM.description": "Summon [gold]Jaw Worm[/gold].",
+    "THECHOSENONE-JAW_WORM.title": "Jaw Worm",
     
     "THECHOSENONE-BLOOD_INFUSION.description": "The first time each turn you lose HP, gain {RitualPower:diff()} [gold]Ritual[/gold].",
     "THECHOSENONE-BLOOD_INFUSION.title": "Blood Infusion",
@@ -93,5 +95,7 @@
     "THECHOSENONE-SLIME_STRIKE.description": "Deal {Damage:diff()} damage.",
     "THECHOSENONE-SLIME_STRIKE.title": "Slime Strike",
     "THECHOSENONE-LOUSE_STRIKE.description": "Deal {Damage:diff()} damage.{IfUpgraded:show: Apply {BleedingPower:diff()} [gold]Bleeding[/gold].|}",
-    "THECHOSENONE-LOUSE_STRIKE.title": "Louse Strike"
+    "THECHOSENONE-LOUSE_STRIKE.title": "Louse Strike",
+    "THECHOSENONE-GNASH.description": "Deal {Damage:diff()} damage. Gain {Block:diff()} [gold]Block[/gold].",
+    "THECHOSENONE-GNASH.title": "Gnash"
 }
