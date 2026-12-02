@@ -67,7 +67,6 @@
     "THECHOSENONE-BLOOD_SURGE.title": "Blood Surge",
     "THECHOSENONE-BLOODGUARD.description": "Gain {Block:diff()} [gold]Block[/gold]. Gain {CalculationExtra:diff()} additional [gold]Block[/gold] for each [gold]Ritual[/gold].{InCombat: (Gain {CalculatedBlock:diff()} [gold]Block[/gold])|}",
     "THECHOSENONE-BLOODGUARD.title": "Bloodguard",
-    
     "THECHOSENONE-RED_LOUSE.description": "Summon [gold]Red Louse[/gold].",
     "THECHOSENONE-RED_LOUSE.title": "Red Louse",
     
@@ -81,6 +80,8 @@
     "THECHOSENONE-ETERNAL_DEVOTION.title": "Eternal Devotion",
     "THECHOSENONE-BLOODTHIRSTY.description": "Whenever you attack an enemy, apply {BleedingPower:diff()} [gold]Bleeding[/gold].",
     "THECHOSENONE-BLOODTHIRSTY.title": "Bloodthirsty",
+    "THECHOSENONE-RITUAL_WARD.description": "Whenever you gain [gold]Ritual[/gold], gain {Block:diff()} [gold]Block[/gold].",
+    "THECHOSENONE-RITUAL_WARD.title": "Ritual Ward",
 
     "THECHOSENONE-UNBOUND.description": "{IsAwakened:Deal {AwakenedDamage:diff()} damage.|Deal {Damage:diff()} damage. Gain {Block:diff()} [gold]Block[/gold].}",
     "THECHOSENONE-UNBOUND.title": "Unbound",

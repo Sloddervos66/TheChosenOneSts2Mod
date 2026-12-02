@@ -25,5 +25,9 @@
 
     "THECHOSENONE-BLOODTHIRSTY_POWER.description": "Whenever you attack an enemy, apply [gold]Bleeding[/gold].",
     "THECHOSENONE-BLOODTHIRSTY_POWER.smartDescription": "Whenever you attack an enemy, apply [blue]{Amount}[/blue] [gold]Bleeding[/gold].",
-    "THECHOSENONE-BLOODTHIRSTY_POWER.title": "Bloodthirsty"
+    "THECHOSENONE-BLOODTHIRSTY_POWER.title": "Bloodthirsty",
+
+    "THECHOSENONE-RITUAL_WARD_POWER.description": "Whenever you gain [gold]Ritual[/gold], gain [gold]Block[/gold].",
+    "THECHOSENONE-RITUAL_WARD_POWER.smartDescription": "Whenever you gain [gold]Ritual[/gold], gain [blue]{Amount}[/blue] [gold]Block[/gold].",
+    "THECHOSENONE-RITUAL_WARD_POWER.title": "Ritual Ward"
 }
