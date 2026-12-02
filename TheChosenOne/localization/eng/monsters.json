@@ -6,5 +6,8 @@
     "THECHOSENONE-RAVAGER_SLIME_MINION.description": "{MaxInitialHp} HP. At the start of your turn gain [gold]Slime Strike[/gold].",
 
     "THECHOSENONE-RED_LOUSE_MINION.name": "Red Louse",
-    "THECHOSENONE-RED_LOUSE_MINION.description": "{MaxInitialHp} HP. At the start of your turn gain [gold]Louse Strike[/gold]."
+    "THECHOSENONE-RED_LOUSE_MINION.description": "{MaxInitialHp} HP. At the start of your turn gain [gold]Louse Strike[/gold].",
+
+    "THECHOSENONE-CULTIST_MINION.name": "Cultist",
+    "THECHOSENONE-CULTIST_MINION.description": "{MaxInitialHp} HP. At the start of your turn gain {RitualPower:diff()} [gold]Ritual[/gold]."
 }
