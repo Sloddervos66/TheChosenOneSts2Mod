@@ -75,6 +75,8 @@
     "THECHOSENONE-JAW_WORM.title": "Jaw Worm",
     "THECHOSENONE-SHIELD_GREMLIN.description": "Summon [gold]Shield Gremlin[/gold].{IfUpgraded:show: Gain {Block:diff()} [gold]Block[/gold].|}",
     "THECHOSENONE-SHIELD_GREMLIN.title": "Shield Gremlin",
+    "THECHOSENONE-MEND.description": "Heal all your [gold]Minions[/gold] for {Heal:diff()} HP.",
+    "THECHOSENONE-MEND.title": "Mend",
     
     "THECHOSENONE-BLOOD_INFUSION.description": "The first time each turn you lose HP, gain {RitualPower:diff()} [gold]Ritual[/gold].",
     "THECHOSENONE-BLOOD_INFUSION.title": "Blood Infusion",
