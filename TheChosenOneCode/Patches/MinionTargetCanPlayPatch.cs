@@ -9,7 +9,7 @@ using TheChosenOne.TheChosenOneCode.Minions;
 namespace TheChosenOne.TheChosenOneCode.Patches;
 
 [HarmonyPatch]
-public class SacrificeCanPlayPatch
+public class MinionTargetCanPlayPatch
 {
     public static MethodBase TargetMethod()
     {
@@ -25,7 +25,11 @@ public class SacrificeCanPlayPatch
     
     public static void Postfix(CardModel __instance, ref UnplayableReason __0, ref AbstractModel? __1, ref bool __result)
     {
-        if (__instance is not TheChosenOneCard { Status: CardStatus.Sacrifice, TargetType: TargetType.AnyAlly } card)
+        if (__instance is not TheChosenOneCard
+            {
+	            TargetType: TargetType.AnyAlly,
+	            Status: CardStatus.Sacrifice or CardStatus.BuffAlly
+            } card)
             return;
 
         var hasMinion = card.Owner.Creature.Pets

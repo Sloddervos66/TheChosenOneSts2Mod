@@ -77,6 +77,8 @@
     "THECHOSENONE-SHIELD_GREMLIN.title": "Shield Gremlin",
     "THECHOSENONE-MEND.description": "Heal all your [gold]Minions[/gold] for {Heal:diff()} HP.",
     "THECHOSENONE-MEND.title": "Mend",
+    "THECHOSENONE-REINFORCE.description": "Increase a [gold]Minion's[/gold] max HP by {MaxHp:diff()} and heal it for {Heal:diff()} HP.",
+    "THECHOSENONE-REINFORCE.title": "Reinforce",
     
     "THECHOSENONE-BLOOD_INFUSION.description": "The first time each turn you lose HP, gain {RitualPower:diff()} [gold]Ritual[/gold].",
     "THECHOSENONE-BLOOD_INFUSION.title": "Blood Infusion",

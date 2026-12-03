@@ -10,7 +10,7 @@ using TheChosenOne.TheChosenOneCode.Minions;
 namespace TheChosenOne.TheChosenOneCode.Patches;
 
 [HarmonyPatch]
-public class SacrificeIsValidTargetPatch
+public class MinionIsValidTargetPatch
 {
     public static MethodBase TargetMethod()
     {
@@ -26,7 +26,7 @@ public class SacrificeIsValidTargetPatch
         if (__instance is not TheChosenOneCard card)
             return;
 
-        if (card.Status != CardStatus.Sacrifice ||
+        if ((card.Status != CardStatus.Sacrifice && card.Status != CardStatus.BuffAlly) ||
             card.TargetType != TargetType.AnyAlly)
             return;
         

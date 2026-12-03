@@ -3,5 +3,6 @@
 public enum CardStatus
 {
     None,
-    Sacrifice
+    Sacrifice,
+    BuffAlly
 }
