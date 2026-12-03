@@ -29,5 +29,9 @@
 
     "THECHOSENONE-RITUAL_WARD_POWER.description": "Whenever you gain [gold]Ritual[/gold], gain [gold]Block[/gold].",
     "THECHOSENONE-RITUAL_WARD_POWER.smartDescription": "Whenever you gain [gold]Ritual[/gold], gain [blue]{Amount}[/blue] [gold]Block[/gold].",
-    "THECHOSENONE-RITUAL_WARD_POWER.title": "Ritual Ward"
+    "THECHOSENONE-RITUAL_WARD_POWER.title": "Ritual Ward",
+
+    "THECHOSENONE-THICK_HIDE_POWER.description": "Whenever a [gold]Minion[/gold] takes damage, reduce the damage.",
+    "THECHOSENONE-THICK_HIDE_POWER.smartDescription": "Whenever a [gold]Minion[/gold] takes damage, reduce the damage by [blue]{Amount}[/blue].",
+    "THECHOSENONE-THICK_HIDE_POWER.title": "Thick Hide"
 }

@@ -50,7 +50,7 @@ public abstract class BaseMinion() : CustomPetModel(true)
         moveState.FollowUpState = moveState;
         return new MonsterMoveStateMachine([moveState], moveState);
     }
-    
+
     public override Creature ModifyUnblockedDamageTarget(Creature target, decimal amount, ValueProp props, Creature? dealer)
     {
         var shouldRedirect =

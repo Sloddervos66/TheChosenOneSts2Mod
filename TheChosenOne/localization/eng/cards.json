@@ -88,6 +88,8 @@
     "THECHOSENONE-BLOODTHIRSTY.title": "Bloodthirsty",
     "THECHOSENONE-RITUAL_WARD.description": "Whenever you gain [gold]Ritual[/gold], gain {Block:diff()} [gold]Block[/gold].",
     "THECHOSENONE-RITUAL_WARD.title": "Ritual Ward",
+    "THECHOSENONE-THICK_HIDE.description": "Whenever a [gold]Minion[/gold] takes damage, reduce the damage by {DamageReduction:diff()}.",
+    "THECHOSENONE-THICK_HIDE.title": "Thick Hide",
 
     "THECHOSENONE-UNBOUND.description": "{IsAwakened:Deal {AwakenedDamage:diff()} damage.|Deal {Damage:diff()} damage. Gain {Block:diff()} [gold]Block[/gold].}",
     "THECHOSENONE-UNBOUND.title": "Unbound",
