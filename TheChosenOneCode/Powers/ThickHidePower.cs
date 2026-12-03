@@ -10,7 +10,7 @@ public sealed class ThickHidePower : TheChosenOnePower
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;
     
-    public override decimal ModifyHpLostAfterOsty(
+    public override decimal ModifyHpLostBeforeOsty(
         Creature target, 
         decimal amount, 
         ValueProp props, 
