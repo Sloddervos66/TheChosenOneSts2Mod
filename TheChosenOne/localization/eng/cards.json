@@ -37,6 +37,8 @@
     "THECHOSENONE-OPEN_WOUND.title": "Open Wound",
     "THECHOSENONE-SANGUINE_WEAPON.description": "Deal {Damage:diff()} damage. If the enemy has [gold]Bleeding[/gold], deal {Damage:diff()} additional damage.",
     "THECHOSENONE-SANGUINE_WEAPON.title": "Sanguine Weapon",
+    "THECHOSENONE-PROTECTIVE_INSTINCT.description": "Deal {Damage:diff()} damage. Your [gold]Minion[/gold] with the lowest HP gains {Block:diff()} [gold]Block[/gold].",
+    "THECHOSENONE-PROTECTIVE_INSTINCT.title": "Protective Instinct",
     
     "THECHOSENONE-SECRECY.description": "Gain {Block:diff()} [gold]Block[/gold]. Add [gold]Retain[/gold] to a card in your [gold]Hand[/gold].",
     "THECHOSENONE-SECRECY.selectionScreenPrompt": "Select a card to add [gold]Retain[/gold] to.",
