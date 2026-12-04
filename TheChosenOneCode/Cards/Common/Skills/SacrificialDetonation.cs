@@ -22,25 +22,17 @@ public class SacrificialDetonation()
         if (cardPlay.Target?.Monster is not BaseMinion minion)
             return;
 
-        var cmd = await DamageCmd
-            .Attack(minion.MaxInitialHp)
-            .FromCard(this, cardPlay)
-            .Targeting(cardPlay.Target)
-            .WithHitFx(DefaultAttackVfx)
-            .Execute(choiceContext);
-        var result = cmd.Results.FirstOrDefault()?.FirstOrDefault();
-        if (result is null)
-            return;
-
-        var damageTaken = result.UnblockedDamage;
         var enemy = Owner.RunState.Rng.CombatTargets.NextItem(Owner.Creature.CombatState?.HittableEnemies ?? []);
         if (enemy is null)
             return;
+        
+        var baseDamage = minion.Creature.CurrentHp;
+        await CreatureCmd.Kill(minion.Creature, this);
 
         await CreatureCmd.Damage(
             choiceContext,
-            enemy,
-            damageTaken * DynamicVars[MultiplyAmount].BaseValue,
+            enemy, 
+            baseDamage * DynamicVars[MultiplyAmount].BaseValue,
             ValueProp.Unpowered,
             Owner.Creature
         );
