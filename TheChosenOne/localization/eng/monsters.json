@@ -21,5 +21,9 @@
 
     "THECHOSENONE-SHIELD_GREMLIN_MINION.name": "Shield Gremlin",
     "THECHOSENONE-SHIELD_GREMLIN_MINION.description": "{MaxInitialHp} HP. At the end of your turn gain {Block:diff()} [gold]Block[/gold].",
-    "THECHOSENONE-SHIELD_GREMLIN_MINION.combat_description": "At the end of your turn gain {Block:diff()} [gold]Block[/gold]."
+    "THECHOSENONE-SHIELD_GREMLIN_MINION.combat_description": "At the end of your turn gain {Block:diff()} [gold]Block[/gold].",
+
+    "THECHOSENONE-ILLUSION_MINION.name": "Illusion",
+    "THECHOSENONE-ILLUSION_MINION.description": "{MaxInitialHp} HP. Whenever you or one of your [gold]Minions[/gold] attacks an enemy, [gold]Illusion[/gold] repeats the attack, dealing {DamageMultiplier}% of the damage dealt. Disappears after {DisappearTurns:diff()} turns.",
+    "THECHOSENONE-ILLUSION_MINION.combat_description": "Whenever you or one of your [gold]Minions[/gold] attacks an enemy, [gold]Illusion[/gold] repeats the attack, dealing {DamageMultiplier:diff()}% of the damage dealt. Disappears after {DisappearTurns:diff()} {DisappearTurns:plural:turn|turns}."
 }

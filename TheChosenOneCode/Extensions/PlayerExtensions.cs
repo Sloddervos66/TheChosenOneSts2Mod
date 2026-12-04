@@ -14,11 +14,6 @@ public static class PlayerExtensions
         return found != null;
     }
 
-    public static void RegisterMinion(this Player player, BaseMinion minion)
-    {
-        player.Creature.GetPower<BloodOfferingPower>()?.RegisterMinion(minion);
-    }
-
     public static async Task<TMinion?> AddMinion<TMinion>(this Player player, bool upgraded = false) where TMinion : BaseMinion
     {
 	    var pet = await PlayerCmd.AddPet<TMinion>(player);
@@ -29,5 +24,10 @@ public static class PlayerExtensions
 	    player.RegisterMinion(minion);
 	    
 	    return minion;
+    }
+    
+    private static void RegisterMinion(this Player player, BaseMinion minion)
+    {
+	    player.Creature.GetPower<BloodOfferingPower>()?.RegisterMinion(minion);
     }
 }

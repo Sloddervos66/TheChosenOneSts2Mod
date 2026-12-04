@@ -41,6 +41,7 @@ public abstract class BaseMinion() : CustomPetModel(true)
     public override int MinInitialHp => MaxInitialHp;
 
     protected virtual IEnumerable<DynamicVar> CanonicalVars => [];
+    protected virtual bool IsMinionInteractable => true;
 
     private DynamicVarSet? _dynamicVars;
     
@@ -56,7 +57,8 @@ public abstract class BaseMinion() : CustomPetModel(true)
         var shouldRedirect =
             target.Side == CombatSide.Player &&
             Creature.PetOwner == target.Player &&
-            Creature.IsAlive;
+            Creature.IsAlive &&
+            IsMinionInteractable;
         
         return base.ModifyUnblockedDamageTarget(
             shouldRedirect

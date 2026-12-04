@@ -91,6 +91,8 @@
     "THECHOSENONE-FINAL_STAND.title": "Final Stand",
     "THECHOSENONE-ULTIMATE_SACRIFICE.description": "Sacrifice a [gold]Minion[/gold], deal {Damage:diff()} damage to {TargetCount:diff()} random enemies.",
     "THECHOSENONE-ULTIMATE_SACRIFICE.title": "Ultimate Sacrifice",
+    "THECHOSENONE-ILLUSION.description": "Summon an [gold]Illusion[/gold] of yourself.",
+    "THECHOSENONE-ILLUSION.title": "Illusion",
     
     "THECHOSENONE-BLOOD_INFUSION.description": "The first time each turn you lose HP, gain {RitualPower:diff()} [gold]Ritual[/gold].",
     "THECHOSENONE-BLOOD_INFUSION.title": "Blood Infusion",
