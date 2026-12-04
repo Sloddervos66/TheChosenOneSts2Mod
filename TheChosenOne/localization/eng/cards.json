@@ -87,6 +87,8 @@
     "THECHOSENONE-EXPENDABLE.title": "Expendable",
     "THECHOSENONE-SOUL_EXTRACTION.description": "Sacrifice a [gold]Minion[/gold], draw {Cards:diff()} cards.",
     "THECHOSENONE-SOUL_EXTRACTION.title": "Soul Extraction",
+    "THECHOSENONE-FINAL_STAND.description": "Sacrifice a [gold]Minion[/gold], gain [gold]Block[/gold] equal to {CalculationExtra:diff()} times its max HP.{InCombat: (Gain {CalculatedBlock:diff()} [gold]Block[/gold])|}",
+    "THECHOSENONE-FINAL_STAND.title": "Final Stand",
     
     "THECHOSENONE-BLOOD_INFUSION.description": "The first time each turn you lose HP, gain {RitualPower:diff()} [gold]Ritual[/gold].",
     "THECHOSENONE-BLOOD_INFUSION.title": "Blood Infusion",
