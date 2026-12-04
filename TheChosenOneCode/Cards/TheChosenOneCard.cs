@@ -51,15 +51,4 @@ public abstract class TheChosenOneCard(int cost, CardType type, CardRarity rarit
         
         return base.ShouldAllowTargeting(target);
     }
-
-    protected async Task<TMinion?> AddMinion<TMinion>(bool upgraded = false) where TMinion : BaseMinion
-    {
-        var pet = await PlayerCmd.AddPet<TMinion>(Owner);
-        if (pet.Monster is not TMinion minion)
-            return null;
-        
-        minion.IsUpgraded = upgraded;
-        Owner.RegisterMinion(minion);
-        return minion;
-    }
 }

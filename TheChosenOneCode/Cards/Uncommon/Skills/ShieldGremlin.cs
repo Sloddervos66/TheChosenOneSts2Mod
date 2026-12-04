@@ -4,6 +4,7 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.ValueProps;
+using TheChosenOne.TheChosenOneCode.Extensions;
 using TheChosenOne.TheChosenOneCode.Minions;
 using HoverTipExtensions = TheChosenOne.TheChosenOneCode.Extensions.HoverTipExtensions;
 
@@ -17,7 +18,7 @@ public sealed class ShieldGremlin()
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        await AddMinion<ShieldGremlinMinion>(IsUpgraded);
+        await Owner.AddMinion<ShieldGremlinMinion>(IsUpgraded);
         if (IsUpgraded)
             await CreatureCmd
                 .GainBlock(Owner.Creature, DynamicVars.Block, cardPlay);

@@ -2,6 +2,7 @@
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.HoverTips;
 using TheChosenOne.TheChosenOneCode.Cards.Token;
+using TheChosenOne.TheChosenOneCode.Extensions;
 using TheChosenOne.TheChosenOneCode.Minions;
 using HoverTipExtensions = TheChosenOne.TheChosenOneCode.Extensions.HoverTipExtensions;
 
@@ -18,7 +19,7 @@ public class RavagerSlime()
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        await AddMinion<RavagerSlimeMinion>();
+        await Owner.AddMinion<RavagerSlimeMinion>();
     }
 
     protected override void OnUpgrade()

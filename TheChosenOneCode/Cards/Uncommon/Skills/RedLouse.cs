@@ -2,6 +2,7 @@
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.HoverTips;
 using TheChosenOne.TheChosenOneCode.Cards.Token;
+using TheChosenOne.TheChosenOneCode.Extensions;
 using TheChosenOne.TheChosenOneCode.Minions;
 using HoverTipExtensions = TheChosenOne.TheChosenOneCode.Extensions.HoverTipExtensions;
 
@@ -18,6 +19,6 @@ public sealed class RedLouse()
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        await AddMinion<RedLouseMinion>(IsUpgraded);
+        await Owner.AddMinion<RedLouseMinion>(IsUpgraded);
     }
 }

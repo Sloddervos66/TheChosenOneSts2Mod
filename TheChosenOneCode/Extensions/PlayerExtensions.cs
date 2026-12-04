@@ -1,4 +1,5 @@
-﻿using MegaCrit.Sts2.Core.Entities.Players;
+﻿using MegaCrit.Sts2.Core.Commands;
+using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Models;
 using TheChosenOne.TheChosenOneCode.Minions;
 using TheChosenOne.TheChosenOneCode.Powers;
@@ -16,5 +17,17 @@ public static class PlayerExtensions
     public static void RegisterMinion(this Player player, BaseMinion minion)
     {
         player.Creature.GetPower<BloodOfferingPower>()?.RegisterMinion(minion);
+    }
+
+    public static async Task<TMinion?> AddMinion<TMinion>(this Player player, bool upgraded = false) where TMinion : BaseMinion
+    {
+	    var pet = await PlayerCmd.AddPet<TMinion>(player);
+	    if (pet.Monster is not TMinion minion)
+		    return null;
+
+	    minion.IsUpgraded = upgraded;
+	    player.RegisterMinion(minion);
+	    
+	    return minion;
     }
 }

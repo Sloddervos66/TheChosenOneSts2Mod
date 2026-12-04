@@ -4,6 +4,7 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models.Powers;
+using TheChosenOne.TheChosenOneCode.Extensions;
 using TheChosenOne.TheChosenOneCode.Minions;
 using HoverTipExtensions = TheChosenOne.TheChosenOneCode.Extensions.HoverTipExtensions;
 
@@ -24,7 +25,7 @@ public sealed class Cultist()
 
 	protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
 	{
-		await AddMinion<CultistMinion>(IsUpgraded);
+		await Owner.AddMinion<CultistMinion>(IsUpgraded);
 		if (IsUpgraded)
 			await PowerCmd.Apply<RitualPower>(
 				choiceContext, 
