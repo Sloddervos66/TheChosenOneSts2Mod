@@ -33,5 +33,9 @@
 
     "THECHOSENONE-THICK_HIDE_POWER.description": "Whenever a [gold]Minion[/gold] takes damage, reduce the damage.",
     "THECHOSENONE-THICK_HIDE_POWER.smartDescription": "Whenever a [gold]Minion[/gold] takes damage, reduce the damage by [blue]{Amount}[/blue].",
-    "THECHOSENONE-THICK_HIDE_POWER.title": "Thick Hide"
+    "THECHOSENONE-THICK_HIDE_POWER.title": "Thick Hide",
+
+    "THECHOSENONE-BULWARK_FORMATION_POWER.description": "Every other turn, summon a [gold]Bulwark Slime[/gold].",
+    "THECHOSENONE-BULWARK_FORMATION_POWER.smartDescription": "Summon [blue]{Amount}[/blue] [gold]Bulwark {Amount:plural:Slime|Slimes}[/gold] {CurrentTurn:plural:next turn|in [blue]{CurrentTurn:diff()}[/blue] turns}.",
+    "THECHOSENONE-BULWARK_FORMATION_POWER.title": "Bulwark Formation"
 }
