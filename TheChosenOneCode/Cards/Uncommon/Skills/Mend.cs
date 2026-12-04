@@ -2,7 +2,7 @@
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
-using TheChosenOne.TheChosenOneCode.Minions;
+using TheChosenOne.TheChosenOneCode.Extensions;
 
 namespace TheChosenOne.TheChosenOneCode.Cards.Uncommon.Skills;
 
@@ -13,7 +13,7 @@ public sealed class Mend()
 
 	protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
 	{
-		var minions = Owner.Creature.Pets.Where(p => p.Monster is BaseMinion).ToList();
+		var minions = Owner.Creature.Pets.GetMinions();
 		if (minions.Count == 0)
 			return;
 
