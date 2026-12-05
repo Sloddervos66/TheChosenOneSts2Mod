@@ -1,5 +1,4 @@
 ﻿using MegaCrit.Sts2.Core.HoverTips;
-using MegaCrit.Sts2.Core.Localization;
 using MegaCrit.Sts2.Core.Models;
 using TheChosenOne.TheChosenOneCode.Minions;
 
@@ -9,8 +8,10 @@ public static class HoverTipExtensions
 {
     public static IHoverTip FromMonster<T>(bool upgraded = false) where T : BaseMinion
     {
-        var monster = ModelDb.Monster<T>();
-        monster.IsUpgraded = upgraded;
+        var monster = ModelDb.Monster<T>().Clone();
+        
+        if (upgraded)
+            monster.Upgrade();
         
         return GetHoverTipFromMinion(monster, false);
     }

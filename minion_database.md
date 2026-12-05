@@ -10,7 +10,7 @@
 | Cultist| 8| At the start of your turn, gain 1 Ritual.| 8 -> 10 HP| Y|
 | Jaw Worm| 10| At the start of your turn, gain a Gnash.| 10 -> 13 HP| Y |
 | Shield Gremlin| 8 | At the end of your turn, gain 5 Block.| 8 -> 10 HP | Y|
-| Illusion| 1| Whenever an enemy is attacked, Illusion attacks it again for 50% of the damage dealt. Disappears after 2 turns.| 50 -> 75% damage. | N|
+| Illusion| 1| Whenever an enemy is attacked, Illusion attacks it again for 50% of the damage dealt. Disappears after 2 turns.| 50 -> 75% damage. | Y|
 
 ### Minion Mechanics
 

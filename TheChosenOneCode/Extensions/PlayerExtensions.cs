@@ -19,8 +19,10 @@ public static class PlayerExtensions
 	    var pet = await PlayerCmd.AddPet<TMinion>(player);
 	    if (pet.Monster is not TMinion minion)
 		    return null;
-
-	    minion.IsUpgraded = upgraded;
+	    
+	    if (upgraded)
+		    minion.Upgrade();
+	    
 	    player.RegisterMinion(minion);
 	    
 	    return minion;

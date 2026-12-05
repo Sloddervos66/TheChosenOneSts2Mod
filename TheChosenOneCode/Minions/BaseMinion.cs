@@ -18,7 +18,6 @@ public abstract class BaseMinion() : CustomPetModel(true)
     public event Action<BaseMinion>? OnDeath;
     
     public bool WasSacrificed { get; private set; }
-    public bool IsUpgraded { get; set; }
 
     public DynamicVarSet DynamicVars
     {
@@ -40,6 +39,8 @@ public abstract class BaseMinion() : CustomPetModel(true)
     
     public override int MinInitialHp => MaxInitialHp;
 
+    protected bool IsUpgraded { get; private set; }
+    
     protected virtual IEnumerable<DynamicVar> CanonicalVars => [];
     protected virtual bool IsMinionInteractable => true;
 
@@ -52,6 +53,25 @@ public abstract class BaseMinion() : CustomPetModel(true)
         return new MonsterMoveStateMachine([moveState], moveState);
     }
 
+    protected virtual void OnUpgrade()
+    {
+    }
+
+    public void Upgrade()
+    {
+        if (IsUpgraded)
+            return;
+
+        IsUpgraded = true;
+        OnUpgrade();
+        DynamicVars.RecalculateForUpgradeOrEnchant();
+    }
+
+    public BaseMinion Clone()
+    {
+        return (BaseMinion)MemberwiseClone();
+    }
+    
     public override Creature ModifyUnblockedDamageTarget(Creature target, decimal amount, ValueProp props, Creature? dealer)
     {
         var shouldRedirect =
