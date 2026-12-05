@@ -33,7 +33,8 @@ public class CoordinatedAssault()
             return;
 
         var minions = Owner.Creature.Pets
-            .Where(c => c.Monster is BaseMinion)
+            .Select(c => c.Monster)
+            .OfType<BaseMinion>()
             .ToList();
         if (minions.Count == 0)
             return;
@@ -45,7 +46,7 @@ public class CoordinatedAssault()
             
             await DamageCmd
                 .Attack(DynamicVars[MinionDamage].BaseValue)
-                .FromMonster(minion.Monster)
+                .FromMonster(minion)
                 .Targeting(cardPlay.Target)
                 .Execute(choiceContext);
         }
