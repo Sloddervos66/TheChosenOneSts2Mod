@@ -110,6 +110,8 @@
     "THECHOSENONE-THICK_HIDE.title": "Thick Hide",
     "THECHOSENONE-BULWARK_FORMATION.description": "Every other turn, summon [gold]Bulwark Slime[/gold].",
     "THECHOSENONE-BULWARK_FORMATION.title": "Bulwark Formation",
+    "THECHOSENONE-PREDATORS_INSTINCT.description": "Whenever your [gold]Minions[/gold] attack an enemy, apply {PredatorsInstinctPower:diff()} [gold]Bleeding[/gold].",
+    "THECHOSENONE-PREDATORS_INSTINCT.title": "Predator's Instinct",
 
     "THECHOSENONE-UNBOUND.description": "{IsAwakened:Deal {AwakenedDamage:diff()} damage.|Deal {Damage:diff()} damage. Gain {Block:diff()} [gold]Block[/gold].}",
     "THECHOSENONE-UNBOUND.title": "Unbound",
