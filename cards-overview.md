@@ -86,7 +86,7 @@ Progress: 4 / 96
 | Predator's instinct                 | 1     | Power - Minion       | Uncommon | Self          | Whenever one of your Minions attacks an enemy, apply 1 Bleeding.                                                                                 | 1 -> 2 Bleeding.                                  | Y                 |
 | Commanding Presence                 | 2     | Power - Minion       | Uncommon | Self           | Whenever you play an Attack card, your Minions deal 2 damage to the targeted enemy.                                                              | 2 -> 3 damage.                                    | Y                 |
 | Unleash the Pack                 | 2     | Attack - Minion       | Uncommon | Any enemy          | All your Minions attack the chosen enemy for 4 damage.                                                                                           | 4 -> 6 damage.                                    | Y                 |
-| Louseling                  | 1      | Attack - Minion       | Uncommon | Any enemy          | Deal 2 damage. Attach a Louseling to the enemy. Exhaust.                                                                                         | Louseling starts at 3 damage.                     | N                 |
+| Louseling                  | 1      | Attack - Minion       | Uncommon | Any enemy          | Deal 2 damage. Attach a Louseling to the enemy. Exhaust.                                                                                         | Louseling starts at 3 damage.                     | Y                 |
 | Death Howl                 | 1     | Power - Minion       | Uncommon | Self          | Whenever one of your Minions dies, your other Minions each attack a random enemy for 3 damage.                                                   | 3 -> 4 damage.                                    | N                 |
 | Coordinated Hunt                 | 1      | Attack - Minion       | Uncommon | Any enemy           | Deal 7 damage. Your minion with the highest HP attacks the target, dealing addition damage equal to half its maximum HP.                         | 7 -> 10 damage.                                   | N                 |
 | Blood Ascension                 | 2      | Skill - Awakened     | Uncommon | Self          | Calm: If you have at least 5 Ritual, transform into Awakened. Exhaust. Awakened: Gain 2 Strength. Exhaust.                                       | 5 -> 3 Ritual. 2 -> 3 Strength.                   | N                 |
@@ -181,5 +181,5 @@ Progress: 4 / 96
 ### Custom Powers
 | # | Name     | Description                                                                               | Implemented (Y/N) |
 |---|----------|-------------------------------------------------------------------------------------------|-------------------|
-| 1 | Bleeding | Deals X damage, where X is stack amount * 5. Weakens the enemy for Y%, where Y is amount. | N                 |
-| 2| Louseling | Deals damage equal to the amount applied. Double the amount at the end of the turn.| N|
+| 1 | Bleeding | Deals X damage, where X is stack amount * 5. Weakens the enemy for Y%, where Y is amount. | Y                 |
+| 2| Louseling | Deals damage equal to the amount applied. Double the amount at the end of the turn.| Y|
