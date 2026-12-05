@@ -23,11 +23,6 @@ public sealed class IllusionMinion : BaseMinion
 
     public override async Task AfterAttack(PlayerChoiceContext choiceContext, AttackCommand command)
     {
-        MainFile.Logger.Info(
-            $"[Illusion] Attack source: {command.Attacker} | " +
-            $"IsPlayer: {command.Attacker?.Player == Creature.PetOwner} | " +
-            $"IsIllusion: {command.Attacker?.Monster is IllusionMinion}");
-        
         var shouldAttack =
             command.Attacker is not null &&
             Creature.IsAlive &&
@@ -40,15 +35,10 @@ public sealed class IllusionMinion : BaseMinion
             return;
 
         var results = command.Results.ToList();
-        MainFile.Logger.Info($"[Illusion] Attacker: {command.Attacker}");
-        MainFile.Logger.Info($"[Illusion] Result groups: {results.Count}");
-        
         foreach (var list in results)
         {
             foreach (var result in list)
             {
-                MainFile.Logger.Info($"[Illusion] Result: {result.TotalDamage} damage to {result.Receiver}");
-                
                 var damageDealt = result.TotalDamage;
                 var target = result.Receiver;
 
