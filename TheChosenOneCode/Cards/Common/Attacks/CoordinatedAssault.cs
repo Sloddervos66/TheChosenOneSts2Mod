@@ -3,6 +3,7 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.ValueProps;
+using TheChosenOne.TheChosenOneCode.Extensions;
 using TheChosenOne.TheChosenOneCode.Minions;
 
 namespace TheChosenOne.TheChosenOneCode.Cards.Common.Attacks;
@@ -32,10 +33,7 @@ public class CoordinatedAssault()
         if (cardPlay.Target.IsDead)
             return;
 
-        var minions = Owner.Creature.Pets
-            .Select(c => c.Monster)
-            .OfType<BaseMinion>()
-            .ToList();
+        var minions = Owner.Creature.Pets.GetMinions();
         if (minions.Count == 0)
             return;
 

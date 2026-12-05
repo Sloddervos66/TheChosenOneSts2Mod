@@ -28,11 +28,11 @@ public sealed class ProtectiveInstinct()
 
         var lowestHpMinion = Owner.Creature.Pets
             .GetMinions()
-            .MinBy(m => m.CurrentHp);
+            .MinBy(m => m.Creature.CurrentHp);
         if (lowestHpMinion is null)
             return;
 
-        await CreatureCmd.GainBlock(lowestHpMinion, DynamicVars.Block, cardPlay);
+        await CreatureCmd.GainBlock(lowestHpMinion.Creature, DynamicVars.Block, cardPlay);
     }
 
     protected override void OnUpgrade()

@@ -20,7 +20,7 @@ public sealed class Mend()
 		foreach (var minion in minions)
 		{
 			await CreatureCmd
-				.Heal(minion, DynamicVars.Heal.BaseValue);
+				.Heal(minion.Creature, DynamicVars.Heal.BaseValue);
 		}
 	}
 

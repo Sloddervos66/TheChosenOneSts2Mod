@@ -5,10 +5,12 @@ namespace TheChosenOne.TheChosenOneCode.Extensions;
 
 public static class ReadOnlyListExtensions
 {
-	public static List<Creature> GetMinions(this IReadOnlyList<Creature> list)
+	public static List<BaseMinion> GetMinions(this IReadOnlyList<Creature> list)
 	{
 		return list
-			.Where(p => p is { Monster: BaseMinion, IsAlive: true })
+			.Where(p => p.IsAlive)
+			.Select(p => p.Monster)
+			.OfType<BaseMinion>()
 			.ToList();
 	}
 }

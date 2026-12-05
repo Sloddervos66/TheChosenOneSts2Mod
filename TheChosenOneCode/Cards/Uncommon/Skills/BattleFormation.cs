@@ -20,7 +20,7 @@ public sealed class BattleFormation()
 
 		foreach (var minion in minions)
 		{
-			await CreatureCmd.GainBlock(minion, DynamicVars.Block, cardPlay);
+			await CreatureCmd.GainBlock(minion.Creature, DynamicVars.Block, cardPlay);
 		}
 	}
 
