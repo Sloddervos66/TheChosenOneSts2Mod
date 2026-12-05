@@ -39,6 +39,8 @@
     "THECHOSENONE-SANGUINE_WEAPON.title": "Sanguine Weapon",
     "THECHOSENONE-PROTECTIVE_INSTINCT.description": "Deal {Damage:diff()} damage. Your [gold]Minion[/gold] with the lowest HP gains {Block:diff()} [gold]Block[/gold].",
     "THECHOSENONE-PROTECTIVE_INSTINCT.title": "Protective Instinct",
+    "THECHOSENONE-UNLEASH_THE_PACK.description": "All your [gold]Minions[/gold] attack the chosen enemy for {Damage:diff()} damage.",
+    "THECHOSENONE-UNLEASH_THE_PACK.title": "Unleash The Pack",
     
     "THECHOSENONE-SECRECY.description": "Gain {Block:diff()} [gold]Block[/gold]. Add [gold]Retain[/gold] to a card in your [gold]Hand[/gold].",
     "THECHOSENONE-SECRECY.selectionScreenPrompt": "Select a card to add [gold]Retain[/gold] to.",
