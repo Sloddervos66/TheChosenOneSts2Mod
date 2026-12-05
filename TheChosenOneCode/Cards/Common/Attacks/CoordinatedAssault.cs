@@ -32,17 +32,23 @@ public class CoordinatedAssault()
         if (cardPlay.Target.IsDead)
             return;
 
-        var extraHits = Owner.Creature.Pets.Count(c => c.Monster is BaseMinion);
-        if (extraHits <= 0)
+        var minions = Owner.Creature.Pets
+            .Where(c => c.Monster is BaseMinion)
+            .ToList();
+        if (minions.Count == 0)
             return;
 
-        await DamageCmd
-            .Attack(DynamicVars[MinionDamage].BaseValue)
-            .WithHitCount(extraHits)
-            .FromCard(this, cardPlay)
-            .Targeting(cardPlay.Target)
-            .WithHitFx(DefaultAttackVfx)
-            .Execute(choiceContext);
+        foreach (var minion in minions)
+        {
+            if (cardPlay.Target.IsDead)
+                break;
+            
+            await DamageCmd
+                .Attack(DynamicVars[MinionDamage].BaseValue)
+                .FromMonster(minion.Monster)
+                .Targeting(cardPlay.Target)
+                .Execute(choiceContext);
+        }
     }
 
     protected override void OnUpgrade()
