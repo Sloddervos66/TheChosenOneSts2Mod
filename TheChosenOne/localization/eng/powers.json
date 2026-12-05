@@ -41,5 +41,9 @@
 
     "THECHOSENONE-PREDATORS_INSTINCT_POWER.description": "Whenever your [gold]Minions[/gold] attack an enemy, apply [gold]Bleeding[/gold].",
     "THECHOSENONE-PREDATORS_INSTINCT_POWER.smartDescription": "Whenever your [gold]Minions[/gold] attack an enemy, apply [blue]{Amount}[/blue] [gold]Bleeding[/gold].",
-    "THECHOSENONE-PREDATORS_INSTINCT_POWER.title": "Predator's Instinct"
+    "THECHOSENONE-PREDATORS_INSTINCT_POWER.title": "Predator's Instinct",
+
+    "THECHOSENONE-COMMANDING_PRESENCE_POWER.description": "Whenever you play an Attack, your [gold]Minions[/gold] deal damage to the targeted enemy.",
+    "THECHOSENONE-COMMANDING_PRESENCE_POWER.smartDescription": "Whenever you play an Attack, your [gold]Minions[/gold] deal [blue]{Amount}[/blue] damage to the targeted enemy.",
+    "THECHOSENONE-COMMANDING_PRESENCE_POWER.title": "Commanding Presence"
 }
