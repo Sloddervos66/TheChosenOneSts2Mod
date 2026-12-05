@@ -49,5 +49,9 @@
 
     "THECHOSENONE-LOUSELING_POWER.description": "Deals damage equal to the amount applied. Double the amount at the end of the turn.",
     "THECHOSENONE-LOUSELING_POWER.smartDescription": "Deals [blue]{Amount}[/blue] damage at the end of the turn. Doubles afterwards.",
-    "THECHOSENONE-LOUSELING_POWER.title": "Louseling"
+    "THECHOSENONE-LOUSELING_POWER.title": "Louseling",
+
+    "THECHOSENONE-DEATH_HOWL_POWER.description": "Whenever one of your [gold]Minions[/gold] dies, your other [gold]Minions[/gold] each attack a random enemy.",
+    "THECHOSENONE-DEATH_HOWL_POWER.smartDescription": "Whenever one of your [gold]Minions[/gold] dies, your other [gold]Minions[/gold] each attack a random enemy for [blue]{Amount}[/blue] damage.",
+    "THECHOSENONE-DEATH_HOWL_POWER.title": "Death Howl"
 }

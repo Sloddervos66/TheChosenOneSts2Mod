@@ -23,13 +23,6 @@ public static class PlayerExtensions
 	    if (upgraded)
 		    minion.Upgrade();
 	    
-	    player.RegisterMinion(minion);
-	    
 	    return minion;
-    }
-    
-    private static void RegisterMinion(this Player player, BaseMinion minion)
-    {
-	    player.Creature.GetPower<BloodOfferingPower>()?.RegisterMinion(minion);
     }
 }

@@ -10,15 +10,12 @@ using MegaCrit.Sts2.Core.MonsterMoves.MonsterMoveStateMachine;
 using MegaCrit.Sts2.Core.ValueProps;
 using TheChosenOne.TheChosenOneCode.Cards;
 using TheChosenOne.TheChosenOneCode.Enums;
+using TheChosenOne.TheChosenOneCode.Powers;
 
 namespace TheChosenOne.TheChosenOneCode.Minions;
 
 public abstract class BaseMinion() : CustomPetModel(true)
 {
-    public event Action<BaseMinion>? OnDeath;
-    
-    public bool WasSacrificed { get; private set; }
-
     public DynamicVarSet DynamicVars
     {
 	    get
@@ -87,13 +84,49 @@ public abstract class BaseMinion() : CustomPetModel(true)
             amount, props, dealer);
     }
 
-    public override Task AfterDeath(PlayerChoiceContext choiceContext, Creature creature, CardModel? source, bool wasRemovalPrevented,
+    public override async Task AfterDeath(
+        PlayerChoiceContext choiceContext,
+        Creature creature, 
+        CardModel? source, 
+        bool wasRemovalPrevented,
         float deathAnimLength)
     {
-        WasSacrificed = source is TheChosenOneCard card &&
-                        card.HasStatus(CardStatus.Sacrifice);
+        if (creature != Creature)
+            return;
         
-        OnDeath?.Invoke(this);
-        return base.AfterDeath(choiceContext, creature, source, wasRemovalPrevented, deathAnimLength);
+        var wasSacrificed = source is TheChosenOneCard card &&
+                        card.HasStatus(CardStatus.Sacrifice);
+
+        if (wasSacrificed)
+        { 
+            await TriggerSacrificedPowers();
+        }
+        await TriggerDeathPowers();
+    }
+
+    private async Task TriggerSacrificedPowers()
+    {
+        var owner = Creature.PetOwner;
+        if (owner is null)
+            return;
+
+        foreach (var power in owner.Creature.Powers)
+        {
+            if (power is BloodOfferingPower bloodOffering)
+                await bloodOffering.OnMinionSacrificed();
+        }
+    }
+
+    private async Task TriggerDeathPowers()
+    {
+        var owner = Creature.PetOwner;
+        if (owner is null)
+            return;
+
+        foreach (var power in owner.Creature.Powers)
+        {
+            if (power is DeathHowlPower deathHowl)
+                await deathHowl.HandleMinionDeath(this);
+        }
     }
 }
