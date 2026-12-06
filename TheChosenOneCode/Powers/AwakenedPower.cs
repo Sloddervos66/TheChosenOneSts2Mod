@@ -22,7 +22,7 @@ public sealed class AwakenedPower : TheChosenOnePower
             cardPlay.Player != Owner.Player)
             return;
 
-        var cost = cardPlay.Card.EnergyCost.Canonical;
+        var cost = cardPlay.Card.EnergyCost.GetAmountToSpend();
         
         await PowerCmd.Apply<StrengthPower>(
             choiceContext,
