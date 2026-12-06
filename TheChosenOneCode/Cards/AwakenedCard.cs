@@ -10,7 +10,7 @@ public abstract class AwakenedCard(int cost, CardType type, CardRarity rarity, T
     protected const string AwakenedDamage = "AwakenedDamage";
     
     protected bool IsAwakened => 
-        !IsCanonical &&
+	    IsInCombat &&
         Owner.Character is Character.TheChosenOne { CurrentState: CharacterState.Awakened };
 
     protected override void AddExtraArgsToDescription(LocString description)
