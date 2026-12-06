@@ -9,8 +9,6 @@ namespace TheChosenOne.TheChosenOneCode.Cards.Uncommon.Awakened;
 
 public sealed class BloodAscension() : AwakenedCard(2, CardType.Skill, CardRarity.Uncommon, TargetType.Self)
 {
-	public override bool AllowCrossCharacterGeneration => false;
-
 	protected override IEnumerable<DynamicVar> CanonicalVars =>
 	[
 		new PowerVar<RitualPower>(5m),

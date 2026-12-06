@@ -7,7 +7,9 @@ namespace TheChosenOne.TheChosenOneCode.Cards;
 public abstract class AwakenedCard(int cost, CardType type, CardRarity rarity, TargetType target)
     : TheChosenOneCard(cost, type, rarity, target)
 {
-    protected const string AwakenedDamage = "AwakenedDamage";
+	public override bool AllowCrossCharacterGeneration => false;
+
+	protected const string AwakenedDamage = "AwakenedDamage";
     
     protected bool IsAwakened => 
 	    IsInCombat &&
