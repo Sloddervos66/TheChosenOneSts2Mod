@@ -125,6 +125,8 @@
 
     "THECHOSENONE-UNBOUND.description": "{IsAwakened:Deal {AwakenedDamage:diff()} damage.|Deal {Damage:diff()} damage. Gain {Block:diff()} [gold]Block[/gold].}",
     "THECHOSENONE-UNBOUND.title": "Unbound",
+    "THECHOSENONE-BLOOD_ASCENSION.description": "{IsAwakened:Gain {StrengthPower:diff()} [gold]Strength[/gold]|If you have at least {RitualPower:diff()} [gold]Ritual[/gold], transform into [gold]Awakened[/gold]}.",
+    "THECHOSENONE-BLOOD_ASCENSION.title": "Blood Ascension",
     
     "THECHOSENONE-SLIME_GUARD.description": "Gain {Block:diff()} [gold]Block[/gold].",
     "THECHOSENONE-SLIME_GUARD.title": "Slime Guard",
