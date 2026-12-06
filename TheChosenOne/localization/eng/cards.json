@@ -43,6 +43,8 @@
     "THECHOSENONE-UNLEASH_THE_PACK.title": "Unleash The Pack",
     "THECHOSENONE-LOUSELING.description": "Deal {Damage:diff()} damage. Attach a [gold]Louseling[/gold] to the enemy.",
     "THECHOSENONE-LOUSELING.title": "Louseling",
+    "THECHOSENONE-COORDINATED_HUNT.description": "Deal {Damage:diff()} damage. Your [gold]Minion[/gold] with the highest HP attacks the target, dealing damage equal to half its max HP.",
+    "THECHOSENONE-COORDINATED_HUNT.title": "Coordinated Hunt",
     
     "THECHOSENONE-SECRECY.description": "Gain {Block:diff()} [gold]Block[/gold]. Add [gold]Retain[/gold] to a card in your [gold]Hand[/gold].",
     "THECHOSENONE-SECRECY.selectionScreenPrompt": "Select a card to add [gold]Retain[/gold] to.",
