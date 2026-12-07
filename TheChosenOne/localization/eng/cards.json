@@ -133,6 +133,8 @@
     "THECHOSENONE-BLOODLESS_FURY.title": "Bloodless Fury",
     "THECHOSENONE-CATACLYSMIC_FORCE.description": "Deal {IsAwakened:{AwakenedDamage:diff()}|{Damage:diff()}} damage to ALL enemies.",
     "THECHOSENONE-CATACLYSMIC_FORCE.title": "Cataclysmic Force",
+    "THECHOSENONE-UNRELENTING_ASSAULT.description": "Whenever you play an Attack, deal {IsAwakened:{AwakenedDamage:diff()}|{UnrelentingAssaultPower:diff()}} damage to a random enemy.",
+    "THECHOSENONE-UNRELENTING_ASSAULT.title": "Unrelenting Assault",
     
     "THECHOSENONE-SLIME_GUARD.description": "Gain {Block:diff()} [gold]Block[/gold].",
     "THECHOSENONE-SLIME_GUARD.title": "Slime Guard",

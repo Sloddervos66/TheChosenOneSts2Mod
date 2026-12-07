@@ -53,5 +53,9 @@
 
     "THECHOSENONE-DEATH_HOWL_POWER.description": "Whenever one of your [gold]Minions[/gold] dies, your other [gold]Minions[/gold] each attack a random enemy.",
     "THECHOSENONE-DEATH_HOWL_POWER.smartDescription": "Whenever one of your [gold]Minions[/gold] dies, your other [gold]Minions[/gold] each attack a random enemy for [blue]{Amount}[/blue] damage.",
-    "THECHOSENONE-DEATH_HOWL_POWER.title": "Death Howl"
+    "THECHOSENONE-DEATH_HOWL_POWER.title": "Death Howl",
+
+    "THECHOSENONE-UNRELENTING_ASSAULT_POWER.description": "Whenever you play an Attack, deal damage to a random enemy.",
+    "THECHOSENONE-UNRELENTING_ASSAULT_POWER.smartDescription": "Whenever you play an Attack, deal [blue]{Amount}[/blue] damage to a random enemy.",
+    "THECHOSENONE-UNRELENTING_ASSAULT_POWER.title": "Unrelenting Assault"
 }
