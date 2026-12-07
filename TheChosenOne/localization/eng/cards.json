@@ -129,6 +129,8 @@
     "THECHOSENONE-BLOOD_ASCENSION.title": "Blood Ascension",
     "THECHOSENONE-OBLITERATE.description": "{IsAwakened:Deal {AwakenedDamage:diff()} damage|Deal {Damage:diff()} damage}.",
     "THECHOSENONE-OBLITERATE.title": "Obliterate",
+    "THECHOSENONE-BLOODLESS_FURY.description": "{IsAwakened:Deal {AwakenedDamage:diff()} damage. If this kills an enemy, gain {RitualPower:diff()} [gold]Ritual[/gold]|Deal {Damage:diff()} damage}.",
+    "THECHOSENONE-BLOODLESS_FURY.title": "Bloodless Fury",
     
     "THECHOSENONE-SLIME_GUARD.description": "Gain {Block:diff()} [gold]Block[/gold].",
     "THECHOSENONE-SLIME_GUARD.title": "Slime Guard",
