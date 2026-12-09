@@ -143,6 +143,8 @@
     "THECHOSENONE-RAVAGING_BLOW.title": "Ravaging Blow",
     "THECHOSENONE-UNYIELDING_FORM.description": "Whenever you {IsAwakened:deal damage|gain [gold]Block[/gold]}, gain {IsAwakened:{AwakenedDamage:diff()}|{UnyieldingForcePower:diff()} additional} [gold]Block[/gold].",
     "THECHOSENONE-UNYIELDING_FORM.title": "Unyielding Form",
+    "THECHOSENONE-BURNING_RESOLVE.description": "{IsAwakened:Gain {Energy:energyIcons()}.|Gain {Block:diff()} [gold]Block[/gold]. If you have at least {RitualPower:diff()} [gold]Ritual[/gold], draw {Cards:diff()} card.}",
+    "THECHOSENONE-BURNING_RESOLVE.title": "Burning Resolve",
     
     "THECHOSENONE-SLIME_GUARD.description": "Gain {Block:diff()} [gold]Block[/gold].",
     "THECHOSENONE-SLIME_GUARD.title": "Slime Guard",
