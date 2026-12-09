@@ -139,6 +139,8 @@
     "THECHOSENONE-UNBRIDLED_FURY.title": "Unbridled Fury",
     "THECHOSENONE-RUINOUS_PRESENCE.description": "At the start of your turn, deal {IsAwakened:{AwakenedDamage:diff()}|{RuinousPresencePower:diff()}} damage to ALL enemies.",
     "THECHOSENONE-RUINOUS_PRESENCE.title": "Ruinous Presence",
+    "THECHOSENONE-RAVAGING_BLOW.description": "Deal {Damage:diff()} damage{IsAwakened: {AwakenedDamage:diff()} times|}.",
+    "THECHOSENONE-RAVAGING_BLOW.title": "Ravaging Blow",
     
     "THECHOSENONE-SLIME_GUARD.description": "Gain {Block:diff()} [gold]Block[/gold].",
     "THECHOSENONE-SLIME_GUARD.title": "Slime Guard",
