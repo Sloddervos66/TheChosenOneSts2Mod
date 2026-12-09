@@ -135,6 +135,8 @@
     "THECHOSENONE-CATACLYSMIC_FORCE.title": "Cataclysmic Force",
     "THECHOSENONE-UNRELENTING_ASSAULT.description": "Whenever you play an Attack, deal {IsAwakened:{AwakenedDamage:diff()}|{UnrelentingAssaultPower:diff()}} damage to a random enemy.",
     "THECHOSENONE-UNRELENTING_ASSAULT.title": "Unrelenting Assault",
+    "THECHOSENONE-UNBRIDLED_FURY.description": "The first Attack you play each turn deals {IsAwakened:{AwakenedDamage:diff()}|{UnbridledFuryPower:diff()}} additional damage.",
+    "THECHOSENONE-UNBRIDLED_FURY.title": "Unbridled Fury",
     
     "THECHOSENONE-SLIME_GUARD.description": "Gain {Block:diff()} [gold]Block[/gold].",
     "THECHOSENONE-SLIME_GUARD.title": "Slime Guard",

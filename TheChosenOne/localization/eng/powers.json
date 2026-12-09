@@ -57,5 +57,9 @@
 
     "THECHOSENONE-UNRELENTING_ASSAULT_POWER.description": "Whenever you play an Attack, deal damage to a random enemy.",
     "THECHOSENONE-UNRELENTING_ASSAULT_POWER.smartDescription": "Whenever you play an Attack, deal [blue]{Amount}[/blue] damage to a random enemy.",
-    "THECHOSENONE-UNRELENTING_ASSAULT_POWER.title": "Unrelenting Assault"
+    "THECHOSENONE-UNRELENTING_ASSAULT_POWER.title": "Unrelenting Assault",
+
+    "THECHOSENONE-UNBRIDLED_FURY_POWER.description": "The first Attack you play each turn deals additional damage.",
+    "THECHOSENONE-UNBRIDLED_FURY_POWER.smartDescription": "The first Attack you play each turn deals [blue]{Amount}[/blue] additional damage.",
+    "THECHOSENONE-UNBRIDLED_FURY_POWER.title": "Unbridled Fury"
 }
