@@ -65,5 +65,11 @@
 
     "THECHOSENONE-RUINOUS_PRESENCE_POWER.description": "At the start of your turn, deal damage to ALL enemies.",
     "THECHOSENONE-RUINOUS_PRESENCE_POWER.smartDescription": "At the start of your turn, deal [blue]{Amount}[/blue] damage to ALL enemies.",
-    "THECHOSENONE-RUINOUS_PRESENCE_POWER.title": "Ruinous Presence"
+    "THECHOSENONE-RUINOUS_PRESENCE_POWER.title": "Ruinous Presence",
+
+    "THECHOSENONE-UNYIELDING_FORCE_POWER.description": "Whenever you gain [gold]Block[/gold], gain additional [gold]Block[/gold].",
+    "THECHOSENONE-UNYIELDING_FORCE_POWER.descriptionAwakened": "Whenever you deal damage, gain [gold]Block[/gold].",
+    "THECHOSENONE-UNYIELDING_FORCE_POWER.smartDescription": "Whenever you gain [gold]Block[/gold], gain [blue]{Amount}[/blue] additional [gold]Block[/gold].",
+    "THECHOSENONE-UNYIELDING_FORCE_POWER.smartDescriptionAwakened": "Whenever you deal damage, gain [blue]{Amount}[/blue] [gold]Block[/gold].",
+    "THECHOSENONE-UNYIELDING_FORCE_POWER.title": "Unyielding Force"
 }
