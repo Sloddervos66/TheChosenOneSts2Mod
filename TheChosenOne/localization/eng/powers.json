@@ -61,5 +61,9 @@
 
     "THECHOSENONE-UNBRIDLED_FURY_POWER.description": "The first Attack you play each turn deals additional damage.",
     "THECHOSENONE-UNBRIDLED_FURY_POWER.smartDescription": "The first Attack you play each turn deals [blue]{Amount}[/blue] additional damage.",
-    "THECHOSENONE-UNBRIDLED_FURY_POWER.title": "Unbridled Fury"
+    "THECHOSENONE-UNBRIDLED_FURY_POWER.title": "Unbridled Fury",
+
+    "THECHOSENONE-RUINOUS_PRESENCE_POWER.description": "At the start of your turn, deal damage to ALL enemies.",
+    "THECHOSENONE-RUINOUS_PRESENCE_POWER.smartDescription": "At the start of your turn, deal [blue]{Amount}[/blue] damage to ALL enemies.",
+    "THECHOSENONE-RUINOUS_PRESENCE_POWER.title": "Ruinous Presence"
 }
