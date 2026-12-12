@@ -15,7 +15,8 @@ public sealed class ThickHidePower : TheChosenOnePower
         decimal amount, 
         ValueProp props, 
         Creature? dealer,
-        CardModel? cardSource)
+        CardModel? cardSource,
+        DamagePreviewTiming timing)
     {
         return ShouldReduceDamage(target)
             ? Math.Max(amount - Amount, 0m)
