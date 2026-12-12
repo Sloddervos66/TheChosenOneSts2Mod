@@ -111,28 +111,28 @@ Progress: 4 / 96
 | Undying Legion         | 3     | Power - Minion        | Rare   | Self           | Whenever a Minion dies, resummon it with 1 HP.                                               | Minion gains 1 Intangible.                    | N                 |
 | Soul Harvest         | 3     | Skill - Minion        | Rare   | Self          | Sacrifice ALL Minions. Gain 1 Energy and draw 1 Card for each sacrificed Minion.             | 1 -> 2 Cards.                    | N                 |
 | Immolation         | 2      | Power - Minion        | Rare   | Self           | Whenever you Sacrifice a Minion, gain 5 Block and 1 Strength.                                | 5 -> 8 Block.                    | N                 |
+| Gargoyle         | 3     | Skill - Minion        | Rare   | Self          | Summon Gargoyle.                                                                                             |                     | N                 |
 |          |      | - Minion        | Rare   |           |                                                                                              |                     | N                 |
-|          |      | - Minion        | Rare   |           |                                                                                              |                     | N                 |
-| True awakeneing         | 3      | Skill - Awakened      | Rare   | Self           | Calm: Transform into Awakened. Gain 1 Energy. Exhaust. Awakened: Summon 1 Cultists. Exhaust. | 1 -> 2 Energy. 1 -> 2 summons.                    | N                 |
+| True awakening         | 3      | Skill - Awakened      | Rare   | Self           | Calm: Transform into Awakened. Gain 1 Energy. Exhaust. Awakened: Summon 1 Cultist. Exhaust. | 1 -> 2 Energy. 1 -> 2 summons.                    | N                 |
 |          |      | - Awakened      | Rare   |           |                                                                                              |                     | N                 |
 |          |      | - Awakened      | Rare   |           |                                                                                              |                     | N                 |
-|          |      | - Awakened      | Rare   |           |                                                                                              |                     | N                 |
-|          |      | - Awakened      | Rare   |           |                                                                                              |                     | N                 |
-|          |      | - Awakened      | Rare   |           |                                                                                              |                     | N                 |
-|          |      | - Awakened      | Rare   |           |                                                                                              |                     | N                 |
-|          |      | - Awakened      | Rare   |           |                                                                                              |                     | N                 |
-|          |      | - Awakened      | Rare   |           |                                                                                              |                     | N                 |
-|          |      | - Awakened      | Rare   |           |                                                                                              |                     | N                 |
-|          |      | - Awakened      | Rare   |           |                                                                                              |                     | N                 |
-|          |      | - Awakened      | Rare   |           |                                                                                              |                     | N                 |
-|          |      | - Awakened      | Rare   |           |                                                                                              |                     | N                 |
-|          |      | - Awakened      | Rare   |           |                                                                                              |                     | N                 |
-|          |      | - Awakened      | Rare   |           |                                                                                              |                     | N                 |
-|          |      | - Awakened      | Rare   |           |                                                                                              |                     | N                 |
-|          |      | - Awakened      | Rare   |           |                                                                                              |                     | N                 |
-|          |      | - Awakened      | Rare   |           |                                                                                              |                     | N                 |
-|          |      | - Awakened      | Rare   |           |                                                                                              |                     | N                 |
-|          |      | - Awakened      | Rare   |           |                                                                                              |                     | N                 |
+|          |      | - Ritual      | Rare   |           |                                                                                              |                     | N                 |
+|          |      | - Ritual      | Rare   |           |                                                                                              |                     | N                 |
+|          |      | - Ritual      | Rare   |           |                                                                                              |                     | N                 |
+|          |      | - Ritual      | Rare   |           |                                                                                              |                     | N                 |
+|          |      | - Ritual      | Rare   |           |                                                                                              |                     | N                 |
+|          |      | - Ritual      | Rare   |           |                                                                                              |                     | N                 |
+|          |      | - Ritual      | Rare   |           |                                                                                              |                     | N                 |
+|          |      | - Ritual      | Rare   |           |                                                                                              |                     | N                 |
+|          |      | - Ritual      | Rare   |           |                                                                                              |                     | N                 |
+|          |      | - Ritual      | Rare   |           |                                                                                              |                     | N                 |
+|          |      | - Minion      | Rare   |           |                                                                                              |                     | N                 |
+|          |      | - Minion      | Rare   |           |                                                                                              |                     | N                 |
+|          |      | - Minion      | Rare   |           |                                                                                              |                     | N                 |
+|          |      | - Minion      | Rare   |           |                                                                                              |                     | N                 |
+|          |      | - Minion      | Rare   |           |                                                                                              |                     | N                 |
+|          |      | - Minion      | Rare   |           |                                                                                              |                     | N                 |
+|          |      | - Minion      | Rare   |           |                                                                                              |                     | N                 |
 
 ## Token Cards
 
