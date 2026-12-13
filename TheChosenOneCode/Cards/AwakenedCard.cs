@@ -13,7 +13,7 @@ public abstract class AwakenedCard(int cost, CardType type, CardRarity rarity, T
 
 	protected const string AwakenedDamage = "AwakenedDamage";
     
-    public bool IsAwakened => 
+    protected bool IsAwakened => 
 	    IsPreviewMode ||
 	    (IsInCombat && Owner.Character is Character.TheChosenOne { CurrentState: CharacterState.Awakened });
 
