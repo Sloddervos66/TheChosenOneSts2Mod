@@ -1,11 +1,11 @@
-﻿using MegaCrit.Sts2.Core.Entities.Cards;
-using MegaCrit.Sts2.Core.Entities.Creatures;
+﻿using MegaCrit.Sts2.Core.Commands;
+using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
-using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Powers;
-using TheChosenOne.TheChosenOneCode.Minions;
+using TheChosenOne.TheChosenOneCode.Constants;
+using TheChosenOne.TheChosenOneCode.Powers;
 
 namespace TheChosenOne.TheChosenOneCode.Cards.Rare.Powers;
 
@@ -23,13 +23,7 @@ public sealed class UndyingLegion() : TheChosenOneCard(3, CardType.Power, CardRa
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        
-    }
-
-    public override async Task AfterDeath(PlayerChoiceContext choiceContext, Creature creature, CardModel? source, bool wasRemovalPrevented, float deathAnimLength)
-    {
-        if (creature.Monster is not BaseMinion minion || 
-            Owner.Creature.Pets.All(p => p != creature))
-            return;
+        await CreatureCmd.TriggerAnim(Owner.Creature, TriggerAnimNames.PowerUp, Owner.Character.PowerUpAnimDelay);
+        var undyingLegion = await PowerCmd.Apply<UndyingLegionPower>(choiceContext, Owner.Creature, 1m, Owner.Creature, this);
     }
 }
