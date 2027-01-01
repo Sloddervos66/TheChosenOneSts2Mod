@@ -25,5 +25,9 @@ public sealed class UndyingLegion() : TheChosenOneCard(3, CardType.Power, CardRa
     {
         await CreatureCmd.TriggerAnim(Owner.Creature, TriggerAnimNames.PowerUp, Owner.Character.PowerUpAnimDelay);
         var undyingLegion = await PowerCmd.Apply<UndyingLegionPower>(choiceContext, Owner.Creature, 1m, Owner.Creature, this);
+        if (undyingLegion is null)
+            return;
+        
+        undyingLegion.IsUpgraded = true;
     }
 }
