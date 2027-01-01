@@ -101,7 +101,7 @@
     "THECHOSENONE-ULTIMATE_SACRIFICE.title": "Ultimate Sacrifice",
     "THECHOSENONE-ILLUSION.description": "Summon an [gold]Illusion[/gold] of yourself.",
     "THECHOSENONE-ILLUSION.title": "Illusion",
-    "THECHOSENONE-AMPLIFY.description": "Double your [gold]Ritual[/gold].",
+    "THECHOSENONE-AMPLIFY.description": "{IsTripled:Triple|Double} your [gold]Ritual[/gold].",
     "THECHOSENONE-AMPLIFY.title": "Amplify",
     
     "THECHOSENONE-BLOOD_INFUSION.description": "The first time each turn you lose HP, gain {RitualPower:diff()} [gold]Ritual[/gold].",
