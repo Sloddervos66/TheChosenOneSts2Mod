@@ -71,5 +71,9 @@
     "THECHOSENONE-UNYIELDING_FORCE_POWER.descriptionAwakened": "Whenever you deal damage, gain [gold]Block[/gold].",
     "THECHOSENONE-UNYIELDING_FORCE_POWER.smartDescription": "Whenever you gain [gold]Block[/gold], gain [blue]{Amount}[/blue] additional [gold]Block[/gold].",
     "THECHOSENONE-UNYIELDING_FORCE_POWER.smartDescriptionAwakened": "Whenever you deal damage, gain [blue]{Amount}[/blue] [gold]Block[/gold].",
-    "THECHOSENONE-UNYIELDING_FORCE_POWER.title": "Unyielding Force"
+    "THECHOSENONE-UNYIELDING_FORCE_POWER.title": "Unyielding Force",
+    
+    "THECHOSENONE-UNDYING_LEGION_POWER.description": "Whenever a [gold]Minion[/gold] dies, resummon it.{IsUpgraded: It gains [gold]Intangible[/gold].|}",
+    "THECHOSENONE-UNDYING_LEGION_POWER.smartDescription": "Whenever a [gold]Minion[/gold] dies, resummon it.{IsUpgraded: It gains [blue]{IntangiblePower:diff()}[/blue] [gold]Intangible[/gold].|}",
+    "THECHOSENONE-UNDYING_LEGION_POWER.title": "Undying Legion"
 }
