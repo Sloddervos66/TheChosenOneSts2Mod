@@ -106,7 +106,7 @@ Progress: 4 / 96
 
 | Name     | Cost | Type            | Rarity | Target    | Description                                                                                  | Upgraded            | Implemented (Y/N) |
 |----------|------|-----------------|--------|-----------|----------------------------------------------------------------------------------------------|---------------------|-------------------|
-| Amputate | 3    | Attack - Ritual | Rare   | Any enemy | Deals 12 damage. Applies 5 bleeding. Gain 2 Ritual. Ethereal.                                | 5 -> 7, 2 -> 4.     | N                 |
+| Amputate | 3    | Attack - Ritual | Rare   | Any enemy | Deals 12 damage. Applies 5 bleeding. Gain 2 Ritual. Ethereal.                                | 5 -> 7, 2 -> 4.     | Y                 |
 | Amplify  | 2    | Skill - Ritual  | Rare   | Self      | Double your Ritual. Exhaust.                                                                 | Triple your Ritual. | N                 |
 | Undying Legion         | 3     | Power - Minion        | Rare   | Self           | Whenever a Minion dies, resummon it with 1 HP.                                               | Minion gains 1 Intangible.                    | N                 |
 | Soul Harvest         | 3     | Skill - Minion        | Rare   | Self          | Sacrifice ALL Minions. Gain 1 Energy and draw 1 Card for each sacrificed Minion.             | 1 -> 2 Cards.                    | N                 |
