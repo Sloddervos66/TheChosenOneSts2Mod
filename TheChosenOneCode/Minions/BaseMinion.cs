@@ -37,6 +37,7 @@ public abstract class BaseMinion() : CustomPetModel(true)
     public override int MinInitialHp => MaxInitialHp;
 
     public bool IsUpgraded { get; private set; }
+    public bool WasResummoned { get; set; }
     
     protected virtual IEnumerable<DynamicVar> CanonicalVars => [];
     protected virtual bool IsMinionInteractable => true;

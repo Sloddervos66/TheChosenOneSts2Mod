@@ -73,9 +73,9 @@
     "THECHOSENONE-UNYIELDING_FORCE_POWER.smartDescriptionAwakened": "Whenever you deal damage, gain [blue]{Amount}[/blue] [gold]Block[/gold].",
     "THECHOSENONE-UNYIELDING_FORCE_POWER.title": "Unyielding Force",
     
-    "THECHOSENONE-UNDYING_LEGION_POWER.description": "Whenever a [gold]Minion[/gold] dies, resummon it.",
-    "THECHOSENONE-UNDYING_LEGION_POWER.smartDescription": "Whenever a [gold]Minion[/gold] dies, resummon it with [blue]{MaxHp:diff()}[/blue] HP.",
-    "THECHOSENONE-UNDYING_LEGION_POWER.upgradedDescription": "Whenever a [gold]Minion[/gold] dies, resummon it. It gains [gold]Intangible[/gold].",
-    "THECHOSENONE-UNDYING_LEGION_POWER.upgradedSmartDescription": "Whenever a [gold]Minion[/gold] dies, resummon it with [blue]{MaxHp:diff()}[/blue] HP. It gains [blue]{IntangiblePower:diff()}[/blue] [gold]Intangible[/gold].",
+    "THECHOSENONE-UNDYING_LEGION_POWER.description": "The first time each [gold]Minion[/gold] dies, resummon it.",
+    "THECHOSENONE-UNDYING_LEGION_POWER.smartDescription": "The first time each [gold]Minion[/gold] dies, resummon it with [blue]{MaxHp:diff()}[/blue] HP.",
+    "THECHOSENONE-UNDYING_LEGION_POWER.upgradedDescription": "The first time each [gold]Minion[/gold] dies, resummon it. It gains [gold]Intangible[/gold].",
+    "THECHOSENONE-UNDYING_LEGION_POWER.upgradedSmartDescription": "The first time each [gold]Minion[/gold] dies, resummon it with [blue]{MaxHp:diff()}[/blue] HP. It gains [blue]{IntangiblePower:diff()}[/blue] [gold]Intangible[/gold].",
     "THECHOSENONE-UNDYING_LEGION_POWER.title": "Undying Legion"
 }

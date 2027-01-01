@@ -50,7 +50,7 @@ public sealed class UndyingLegionPower : TheChosenOnePower
     public override async Task AfterDeath(PlayerChoiceContext choiceContext, Creature creature, CardModel? source, bool wasRemovalPrevented, float deathAnimLength)
     {
         if (wasRemovalPrevented ||
-            creature.Monster is not BaseMinion deadMinion ||
+            creature.Monster is not BaseMinion { WasResummoned: false } deadMinion ||
             Owner.Player is not { } player ||
             creature.PetOwner != player)
             return;
@@ -59,6 +59,7 @@ public sealed class UndyingLegionPower : TheChosenOnePower
         if (minion is null)
 	        return;
 
+        minion.WasResummoned = true;
         var newCreature = minion.Creature;
         newCreature.SetCurrentHpInternal(DynamicVars.MaxHp.BaseValue);
 
