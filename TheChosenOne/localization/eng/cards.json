@@ -45,6 +45,8 @@
     "THECHOSENONE-LOUSELING.title": "Louseling",
     "THECHOSENONE-COORDINATED_HUNT.description": "Deal {Damage:diff()} damage. Your [gold]Minion[/gold] with the highest HP attacks the target, dealing damage equal to half its max HP.",
     "THECHOSENONE-COORDINATED_HUNT.title": "Coordinated Hunt",
+    "THECHOSENONE-AMPUTATE.description": "Deal {Damage:diff()} damage. Apply {BleedingPower:diff()} [gold]Bleeding[/gold]. Gain {RitualPower:diff()} [gold]Ritual[/gold].",
+    "THECHOSENONE-AMPUTATE.title": "Amputate",
     
     "THECHOSENONE-SECRECY.description": "Gain {Block:diff()} [gold]Block[/gold]. Add [gold]Retain[/gold] to a card in your [gold]Hand[/gold].",
     "THECHOSENONE-SECRECY.selectionScreenPrompt": "Select a card to add [gold]Retain[/gold] to.",
