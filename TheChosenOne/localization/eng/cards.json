@@ -126,7 +126,7 @@
     "THECHOSENONE-COMMANDING_PRESENCE.title": "Commanding Presence",
     "THECHOSENONE-DEATH_HOWL.description": "Whenever one of your [gold]Minions[/gold] dies, your other [gold]Minions[/gold] each attack a random enemy for {DeathHowlPower:diff()} damage.",
     "THECHOSENONE-DEATH_HOWL.title": "Death Howl",
-    "THECHOSENONE-UNDYING_LEGION.description": "Whenever a [gold]Minion[/gold] dies, resummon it with {MaxHp:diff()} HP.{IsUpgraded:It gains {IntangiblePower:diff()} [gold]Intangible[/gold].|}",
+    "THECHOSENONE-UNDYING_LEGION.description": "Whenever a [gold]Minion[/gold] dies, resummon it with {MaxHp:diff()} HP.{IfUpgraded: It gains {IntangiblePower:diff()} [gold]Intangible[/gold].|}",
     "THECHOSENONE-UNDYING_LEGION.title": "Undying Legion",
 
     "THECHOSENONE-UNBOUND.description": "{IsAwakened:Deal {AwakenedDamage:diff()} damage.|Deal {Damage:diff()} damage. Gain {Block:diff()} [gold]Block[/gold].}",
