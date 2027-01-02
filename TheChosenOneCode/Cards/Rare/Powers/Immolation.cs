@@ -23,7 +23,12 @@ public sealed class Immolation() : TheChosenOneCard(3, CardType.Power, CardRarit
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
         await CreatureCmd.TriggerAnim(Owner.Creature, TriggerAnimNames.PowerUp, Owner.Character.PowerUpAnimDelay);
-        await PowerCmd.Apply<ImmolationPower>(choiceContext, Owner.Creature, 1m, Owner.Creature, this);
+        var appliedPower = await PowerCmd.Apply<ImmolationPower>(choiceContext, Owner.Creature, 1m, Owner.Creature, this);
+        if (appliedPower is null)
+            return;
+        
+        if (IsUpgraded)
+            appliedPower.Upgrade();
     }
 
     protected override void OnUpgrade()
