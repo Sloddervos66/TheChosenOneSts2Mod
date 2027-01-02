@@ -43,12 +43,4 @@ public abstract class TheChosenOneCard(int cost, CardType type, CardRarity rarit
     {
         return Status.HasFlag(status);
     }
-
-    public override bool ShouldAllowTargeting(Creature target)
-    {
-        if (HasStatus(CardStatus.Sacrifice))
-            return target.Monster is BaseMinion;
-        
-        return base.ShouldAllowTargeting(target);
-    }
 }

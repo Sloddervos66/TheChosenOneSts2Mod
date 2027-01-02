@@ -29,8 +29,11 @@ public class MinionIsValidTargetPatch
         if ((card.Status != CardStatus.Sacrifice && card.Status != CardStatus.BuffAlly) ||
             card.TargetType != TargetType.AnyAlly)
             return;
-        
-        if (__0?.Monster is BaseMinion)
+
+        var isLivingMinion = __0 is { IsAlive: true, Monster: BaseMinion };
+        if (card.Status == CardStatus.Sacrifice)
+            __result = isLivingMinion;
+        else if (isLivingMinion)
             __result = true;
     }
 }
