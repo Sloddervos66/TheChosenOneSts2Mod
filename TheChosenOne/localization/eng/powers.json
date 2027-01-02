@@ -79,7 +79,7 @@
     "THECHOSENONE-UNDYING_LEGION_POWER.upgradedSmartDescription": "The first time each [gold]Minion[/gold] dies, resummon it with [blue]{MaxHp:diff()}[/blue] HP. It gains [blue]{IntangiblePower:diff()}[/blue] [gold]Intangible[/gold].",
     "THECHOSENONE-UNDYING_LEGION_POWER.title": "Undying Legion",
 
-    "THECHOSENONE-IMMOLATION_POWER.description": "",
-    "THECHOSENONE-IMMOLATION_POWER.smartDescription": "",
+    "THECHOSENONE-IMMOLATION_POWER.description": "Whenever you sacrifice a [gold]Minion[/gold], gain [gold]Block[/gold] and [/gold]Strength[/gold].",
+    "THECHOSENONE-IMMOLATION_POWER.smartDescription": "Whenever you sacrifice a [gold]Minion[/gold], gain [blue]{Block:diff()}[/blue] [gold]Block[/gold] and [blue]{StrengthPower:diff()}[/blue] [gold]Strength[/gold].",
     "THECHOSENONE-IMMOLATION_POWER.title": "Immolation Power"
 }
