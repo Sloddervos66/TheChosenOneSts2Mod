@@ -2,6 +2,7 @@
 using BaseLib.Extensions;
 using TheChosenOne.TheChosenOneCode.Extensions;
 using MegaCrit.Sts2.Core.Entities.Powers;
+using MegaCrit.Sts2.Core.Localization;
 
 namespace TheChosenOne.TheChosenOneCode.Powers;
 
@@ -28,4 +29,28 @@ public abstract class TheChosenOnePower : CustomPowerModel
     /// Single, but you're suggested to use Single as it is more explicit about how it will work.
     /// </summary>
     public abstract override PowerStackType StackType { get; }
+    
+    public bool IsUpgraded { get; private set; }
+
+    public void Upgrade()
+    {
+        AssertMutable();
+        if (IsUpgraded)
+            return;
+
+        IsUpgraded = true;
+        OnUpgrade();
+    }
+
+    protected virtual void OnUpgrade()
+    {
+    }
+    
+    public override LocString Description => IsUpgraded
+        ? new LocString(locTable, Id.Entry + ".upgradedDescription")
+        : base.Description;
+
+    protected override string SmartDescriptionLocKey => IsUpgraded
+        ? Id.Entry + ".upgradedSmartDescription"
+        : base.SmartDescriptionLocKey;
 }

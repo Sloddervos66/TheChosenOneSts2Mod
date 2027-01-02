@@ -28,7 +28,8 @@ public sealed class UndyingLegion() : TheChosenOneCard(3, CardType.Power, CardRa
         if (undyingLegion is null)
             return;
         
-        undyingLegion.IsUpgraded = IsUpgraded;
+        if (IsUpgraded)
+            undyingLegion.Upgrade();
     }
 
     protected override void OnUpgrade()
