@@ -9,10 +9,7 @@ public class BloodOfferingPower : TheChosenOnePower, IOnMinionSacrificed
 {
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;
-
-    /// <summary>
-    /// This method assumes the minion was sacrificed, so ONLY use it in said context.
-    /// </summary>
+    
     public async Task OnMinionSacrificed()
     {
         await PowerCmd.Apply<RitualPower>(
