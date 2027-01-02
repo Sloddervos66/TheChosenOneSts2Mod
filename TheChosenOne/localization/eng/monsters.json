@@ -25,5 +25,9 @@
 
     "THECHOSENONE-ILLUSION_MINION.name": "Illusion",
     "THECHOSENONE-ILLUSION_MINION.description": "{MaxInitialHp} HP. Whenever you or one of your [gold]Minions[/gold] attacks an enemy, [gold]Illusion[/gold] repeats the attack, dealing {DamageMultiplier}% of the damage dealt. Disappears after {DisappearTurns:diff()} turns.",
-    "THECHOSENONE-ILLUSION_MINION.combat_description": "Whenever you or one of your [gold]Minions[/gold] attacks an enemy, [gold]Illusion[/gold] repeats the attack, dealing {DamageMultiplier:diff()}% of the damage dealt. Disappears after {DisappearTurns:diff()} {DisappearTurns:plural:turn|turns}."
+    "THECHOSENONE-ILLUSION_MINION.combat_description": "Whenever you or one of your [gold]Minions[/gold] attacks an enemy, [gold]Illusion[/gold] repeats the attack, dealing {DamageMultiplier:diff()}% of the damage dealt. Disappears after {DisappearTurns:diff()} {DisappearTurns:plural:turn|turns}.",
+
+    "THECHOSENONE-GARGOYLE_MINION.name": "Gargoyle",
+    "THECHOSENONE-GARGOYLE_MINION.description": "{MaxInitialHp} HP. At the start of your turn, you and your other [gold]Minions[/gold] gain {Block:diff()} [gold]Block[/gold].",
+    "THECHOSENONE-GARGOYLE_MINION.combat_description": "At the start of your turn, you and your other [gold]Minions[/gold] gain {Block:diff()} [gold]Block[/gold]."
 }
