@@ -111,10 +111,9 @@ public abstract class BaseMinion() : CustomPetModel(true)
         if (owner is null)
             return;
 
-        foreach (var power in owner.Creature.Powers)
+        foreach (var power in owner.Creature.Powers.OfType<IOnMinionSacrificed>().ToList())
         {
-            if (power is BloodOfferingPower bloodOffering)
-                await bloodOffering.OnMinionSacrificed();
+            await power.OnMinionSacrificed();
         }
     }
 

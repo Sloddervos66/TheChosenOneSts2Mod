@@ -5,7 +5,7 @@ using MegaCrit.Sts2.Core.Models.Powers;
 
 namespace TheChosenOne.TheChosenOneCode.Powers;
 
-public class BloodOfferingPower : TheChosenOnePower
+public class BloodOfferingPower : TheChosenOnePower, IOnMinionSacrificed
 {
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;
