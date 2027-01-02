@@ -100,12 +100,12 @@ public abstract class BaseMinion() : CustomPetModel(true)
 
         if (wasSacrificed)
         { 
-            await TriggerSacrificedPowers();
+            await TriggerSacrificedPowers(choiceContext);
         }
         await TriggerDeathPowers();
     }
 
-    private async Task TriggerSacrificedPowers()
+    private async Task TriggerSacrificedPowers(PlayerChoiceContext choiceContext)
     {
         var owner = Creature.PetOwner;
         if (owner is null)
@@ -113,7 +113,7 @@ public abstract class BaseMinion() : CustomPetModel(true)
 
         foreach (var power in owner.Creature.Powers.OfType<IOnMinionSacrificed>().ToList())
         {
-            await power.OnMinionSacrificed();
+            await power.OnMinionSacrificed(choiceContext);
         }
     }
 

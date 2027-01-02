@@ -10,10 +10,10 @@ public class BloodOfferingPower : TheChosenOnePower, IOnMinionSacrificed
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;
     
-    public async Task OnMinionSacrificed()
+    public async Task OnMinionSacrificed(PlayerChoiceContext choiceContext)
     {
         await PowerCmd.Apply<RitualPower>(
-            new ThrowingPlayerChoiceContext(),
+            choiceContext,
             Owner,
             Amount,
             Owner,

@@ -62,8 +62,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <Folder Include="TheChosenOneCode\Cards\Rare\Powers\" />
-        <Folder Include="TheChosenOneCode\Cards\Rare\Skills\" />
+        <Folder Include="TheChosenOneCode\Powers\SacrificedPowers\" />
         <Folder Include="TheChosenOne\images\card_portraits\big\"/>
         <Folder Include="TheChosenOne\images\powers\big\"/>
         <Folder Include="TheChosenOne\images\relics\big\"/>
