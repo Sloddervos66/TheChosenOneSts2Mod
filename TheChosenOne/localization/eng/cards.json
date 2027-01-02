@@ -105,6 +105,8 @@
     "THECHOSENONE-AMPLIFY.title": "Amplify",
     "THECHOSENONE-SOUL_HARVEST.description": "Sacrifice ALL your [gold]Minions[/gold]. Gain {Energy:energyIcons()} and draw {Cards:diff()} {Cards:plural:card|cards} for each sacrificed [gold]Minion[/gold].",
     "THECHOSENONE-SOUL_HARVEST.title": "Soul Harvest",
+    "THECHOSENONE-GARGOYLE.description": "Summon a [gold]Gargoyle[/gold].",
+    "THECHOSENONE-GARGOYLE.title": "Gargoyle",
     
     "THECHOSENONE-BLOOD_INFUSION.description": "The first time each turn you lose HP, gain {RitualPower:diff()} [gold]Ritual[/gold].",
     "THECHOSENONE-BLOOD_INFUSION.title": "Blood Infusion",
