@@ -2,7 +2,6 @@
 using BaseLib.Extensions;
 using TheChosenOne.TheChosenOneCode.Extensions;
 using MegaCrit.Sts2.Core.Entities.Powers;
-using MegaCrit.Sts2.Core.Localization;
 
 namespace TheChosenOne.TheChosenOneCode.Powers;
 
@@ -45,12 +44,4 @@ public abstract class TheChosenOnePower : CustomPowerModel
     protected virtual void OnUpgrade()
     {
     }
-    
-    public override LocString Description => IsUpgraded
-        ? new LocString(locTable, Id.Entry + ".upgradedDescription")
-        : base.Description;
-
-    protected override string SmartDescriptionLocKey => IsUpgraded
-        ? Id.Entry + ".upgradedSmartDescription"
-        : base.SmartDescriptionLocKey;
 }

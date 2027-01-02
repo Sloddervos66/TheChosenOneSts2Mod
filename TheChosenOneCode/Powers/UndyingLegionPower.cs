@@ -27,6 +27,14 @@ public sealed class UndyingLegionPower : TheChosenOnePower
         ? [HoverTipFactory.FromPower<IntangiblePower>()] 
         : [];
     
+    public override LocString Description => IsUpgraded
+	    ? new LocString(locTable, Id.Entry + ".upgradedDescription")
+	    : base.Description;
+
+    protected override string SmartDescriptionLocKey => IsUpgraded
+	    ? Id.Entry + ".upgradedSmartDescription"
+	    : base.SmartDescriptionLocKey;
+    
     public override async Task AfterDeath(PlayerChoiceContext choiceContext, Creature creature, CardModel? source, bool wasRemovalPrevented, float deathAnimLength)
     {
         if (wasRemovalPrevented ||
